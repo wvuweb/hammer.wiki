@@ -35,7 +35,7 @@ gulp's strict plugin guidelines assure plugins stay simple and work the way you 
 
 With a minimal API surface, you can pick up gulp in no time. Your build works just like you envision it: a series of streaming pipes.
 
-###Sounds good! How do I get started?
+##Sounds good! How do I get started?
 
 1. Install [Node](http://nodejs.org)
 2. Follow the [Getting Started Guide](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md#getting-started "Getting Started Guide") over at [Gulp's](https://github.com/gulpjs/gulp "Gulp" Github page
