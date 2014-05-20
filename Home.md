@@ -39,7 +39,9 @@ With a minimal API surface, you can pick up gulp in no time. Your build works ju
 
 1. Install [Node](http://nodejs.org)
 2. Follow the [Getting Started Guide](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md#getting-started "Getting Started Guide") over at [Gulp's](https://github.com/gulpjs/gulp "Gulp" Github page
-3. Start with the following gulpfile contents in your theme:
+3. Create a gulpfile with the example content below in your theme:
+4. Win
+
 ####Gulpfile example:
 ```javascript
 var gulp = require('gulp'),
@@ -73,5 +75,5 @@ gulp.task('watch', function () {
 
 gulp.task('default', ['sass','watch']);
 ```
-4. Win
+
 
