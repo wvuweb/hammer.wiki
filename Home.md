@@ -11,6 +11,14 @@ Advanced Topics:
 
 **What is glup?????**
 
+Gulp is a javascript task runner that will allow you to compile your sass, concatenate, hint/lint your javascript, and prefix your css all locally.
+
+**What does it have to do with Hammer?**
+
+Gulp also will allow you to livereload your theme as you develop.
+
+**Gulp claims that it is:**
+
 ####Easy to use
 
 By preferring code over configuration, gulp keeps simple things simple and makes complex tasks manageable.
