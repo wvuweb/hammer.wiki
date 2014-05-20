@@ -15,7 +15,7 @@ Advanced Topics:
 
 ####What does it have to do with Hammer?
 
-[Gulp](https://github.com/gulpjs/gulp "Gulp") also allows you to livereload your theme as you develop.  As long as you install the [gulp-livereload](https://github.com/vohof/gulp-livereload "gulp-livereload") plugin.
+[Gulp](https://github.com/gulpjs/gulp "Gulp") allows you to livereload your theme as you develop.  As long as you install the [gulp-livereload](https://github.com/vohof/gulp-livereload "gulp-livereload") plugin.
 
 ####Gulp claims that it is:
 
