@@ -3,7 +3,25 @@
 
 Advanced Topics:
 
-Gulp:
+##Gulp: The streaming build system
+
+####Easy to use
+
+By preferring code over configuration, gulp keeps simple things simple and makes complex tasks manageable.
+
+####Efficient
+
+By harnessing the power of node's streams you get fast builds that don't write intermediary files to disk.
+
+####High Quality
+
+gulp's strict plugin guidelines assure plugins stay simple and work the way you expect.
+
+####Easy to Learn
+
+With a minimal API surface, you can pick up gulp in no time. Your build works just like you envision it: a series of streaming pipes.
+
+####Gulpfile example:
 ```javascript
 var gulp = require('gulp'),
   sass = require('gulp-sass'),
