@@ -38,7 +38,7 @@ With a minimal API surface, you can pick up gulp in no time. Your build works ju
 ##Sounds good! How do I get started?
 
 1. Install [Node](http://nodejs.org)
-2. Follow the [Getting Started Guide](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md#getting-started "Getting Started Guide") over at [Gulp's](https://github.com/gulpjs/gulp "Gulp" Github page
+2. Follow the [Getting Started Guide](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md#getting-started "Getting Started Guide") over at [Gulp's](https://github.com/gulpjs/gulp "Gulp") Github page
 3. Create a gulpfile with the example content below in your theme:
 4. Win
 
