@@ -3,7 +3,9 @@
 
 Advanced Topics:
 
-##Gulp: The streaming build system
+##Gulp: Whaaat???
+
+**What is glup?????**
 
 ####Easy to use
 
