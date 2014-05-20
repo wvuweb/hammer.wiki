@@ -76,5 +76,5 @@ gulp.task('watch', function () {
 
 gulp.task('default', ['sass','watch']);
 ```
-4.  Win
+4. Win
 
