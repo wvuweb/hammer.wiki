@@ -11,7 +11,7 @@ Advanced Topics:
 
 ####What is Gulp?????
 
-Gulp is a javascript task runner that will allow you to compile your sass, concatenate, hint/lint your javascript, and prefix your css all on the fly.  While CleanSlate will do some of this functionality for you, if you prefer you can opt to do it within your development environment.
+Gulp is a javascript task runner that will allow you to compile your sass, concatenate, hint/lint your javascript, and prefix your css all on the fly.  While [CleanSlate](http://cleanslate.wvu.edu) will do some of this functionality for you, if you prefer you can opt to do it within your development environment.
 
 ####What does it have to do with Hammer?
 
