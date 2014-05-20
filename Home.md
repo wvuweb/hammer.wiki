@@ -7,7 +7,7 @@ Advanced Topics:
 
 [Livereload using Grunt.](http://example.com)
 
-##Gulp: Whaaat???
+##Gulp: Whaaat the???
 
 **What is glup?????**
 
