@@ -11,11 +11,11 @@ Advanced Topics:
 
 ####What is Gulp?????
 
-Gulp is a javascript task runner that will allow you to compile your sass, concatenate, hint/lint your javascript, and prefix your css all on the fly.  While [CleanSlate](http://cleanslate.wvu.edu) will do some of this functionality for you, if you prefer you can opt to do it within your development environment.
+[Gulp](https://github.com/gulpjs/gulp "Gulp") is a javascript task runner that will allow you to compile your sass, concatenate, hint/lint your javascript, and prefix your css all on the fly.  While [CleanSlate](http://cleanslate.wvu.edu) will do some of this functionality for you, if you prefer you can opt to do it within your development environment.
 
 ####What does it have to do with Hammer?
 
-Gulp also allows you to livereload your theme as you develop.  As long as you install the [gulp-livereload](https://github.com/vohof/gulp-livereload "gulp-livereload") plugin.
+[Gulp](https://github.com/gulpjs/gulp "Gulp" also allows you to livereload your theme as you develop.  As long as you install the [gulp-livereload](https://github.com/vohof/gulp-livereload "gulp-livereload") plugin.
 
 ####Gulp claims that it is:
 
@@ -39,7 +39,7 @@ With a minimal API surface, you can pick up gulp in no time. Your build works ju
 
 1. Install [Node](http://nodejs.org)
 
-2. Follow the [Getting Started Guide](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md#getting-started "Getting Started Guide") over at Gulps github page
+2. Follow the [Getting Started Guide](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md#getting-started "Getting Started Guide") over at [Gulp's](https://github.com/gulpjs/gulp "Gulp" Github page
 
 3. Start with the following gulpfile contents in your theme:
 
