@@ -39,10 +39,14 @@ With a minimal API surface, you can pick up gulp in no time. Your build works ju
 
 1. Install [Node](http://nodejs.org)
 2. Follow the [Getting Started Guide](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md#getting-started "Getting Started Guide") over at [Gulp's](https://github.com/gulpjs/gulp "Gulp") Github page
-3. Create a gulpfile with the example content below in your theme:
+3. Create a gulpfile in your theme with one of the examples below:
 4. Win
 
-####Gulpfile example:
+####Gulpfile example 1:
+Example includes gulp-sass, gulp-livereload, and gulp-autoprefixer.  Make sure to install those plugins first.
+
+`npm install gulp-{plugin-name} --save-dev` in the root of your theme.
+
 ```javascript
 var gulp = require('gulp'),
   sass = require('gulp-sass'),
@@ -76,4 +80,48 @@ gulp.task('watch', function () {
 gulp.task('default', ['sass','watch']);
 ```
 
+####Gulpfile example 2:
+Example includes gulp-sass, gulp-browsersync, and gulp-autoprefixer.  Make sure to install those plugins first.
 
+`npm install gulp-{plugin-name} --save-dev` in the root of your theme.
+```javascript
+var gulp = require('gulp'),
+  sass = require('gulp-sass'),
+  browserSync = require('browser-sync');
+  prefix = require('gulp-autoprefixer');
+  
+// Compile Our Sass
+gulp.task('sass', function() {
+  gulp.src(
+    ['scss/*.scss',
+    'scss/**/*.scss'])
+    .pipe(sass())
+    .pipe(prefix("last 1 version", "> 1%", "ie 8", "ie 7", { cascade: true }))
+    .pipe(gulp.dest('stylesheets'))
+    .pipe(browserSync.reload({stream:true}));
+});
+
+gulp.task('reload', function () {
+  gulp.src('views/**/*.html')
+    .pipe(browserSync.reload({stream:true}));
+});
+
+gulp.task('browser-sync', function() {
+    browserSync.init(null, {
+      proxy: {
+        host: "localhost",
+        port: 2000
+      }
+    });
+});
+
+gulp.task('watch', function () {
+  gulp.watch(['**/*.html','**/*.yml'],['reload']);
+  gulp.watch(
+    ['scss/*.scss',
+    'scss/**/*.scss'], 
+    ['sass']);
+});
+
+gulp.task('default', ['sass','watch']);
+```
