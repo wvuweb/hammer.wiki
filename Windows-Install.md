@@ -79,6 +79,7 @@ This install assumes no other version of ruby installed on your system.
     
         example (c:\Users\steve\Documents)
 
+
 6. Load a command prompt
 
     `cd C:/Users/{{user}}/Documents`
