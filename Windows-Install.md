@@ -71,13 +71,13 @@ This install assumes no other version of ruby installed on your system.
     set /P theme=Start Hammer with Theme: %=%
     ruby hammer_server.rb c:\{{directory-to-cleanslate-themes-parent}}\cleanslate_themes\%theme%
 ```
-    replace {{directory-to-hammer-parent}} with the path to the parent folder of hammer
+        replace {{directory-to-hammer-parent}} with the path to the parent folder of hammer
     
-    example (\Users\steve\Documents\hammer\hammer)
+        example (\Users\steve\Documents\hammer\hammer)
     
-    replace {{directory-to-cleanslate-themes}} witht the path to the parent folder of cleanslate_themes
+        replace {{directory-to-cleanslate-themes}} witht the path to the parent folder of cleanslate_themes
     
-    example (c:\Users\steve\Documents)
+        example (c:\Users\steve\Documents)
 
 6. Load a command prompt
 
