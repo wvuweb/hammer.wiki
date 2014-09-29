@@ -63,12 +63,14 @@ This install assumes no other version of ruby installed on your system.
 
     copy the following into hammer.bat
     
+    ```
     @echo off
     echo Loading Hammer...
     c:
     cd \{{directory-to-hammer-parent}}\hammer\hammer
     set /P theme=Start Hammer with Theme: %=%
     ruby hammer_server.rb c:\{{directory-to-cleanslate-themes-parent}}\cleanslate_themes\%theme%
+    ```
 
     replace {{directory-to-hammer-parent}} with the path to the parent folder of hammer
     
