@@ -2,6 +2,8 @@
 
 You can fix this: [Textmate How To](http://manual.macromates.com/en/working_with_text#using_spaces_instead_of_tabs),  [Sublime How To](https://www.sublimetext.com/docs/2/indentation.html), Have a different text editor? [Add your How To in the issues section](https://github.com/wvuweb/hammer/issues). 
 
+###So you've used mock_builder before?  Awesome, if not no worries...
+
 If you are familar with [Mock Builder v2](https://github.com/wvuweb/mock_builder "Mock Builder v2") this `mock_data.yml` file will look familar if not identical to your previous usage.  
 
 [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data-FTW#basic-example-of-a-mock_datayml-file)
