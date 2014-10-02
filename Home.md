@@ -18,7 +18,7 @@ Hammer is all about mock data.  Mock data allows you to "pre-fill" content that 
 
 * Your Text Editor must be set to "Space" tabs, using 2 spaces distance. [Textmate How To](http://manual.macromates.com/en/working_with_text#using_spaces_instead_of_tabs),  [Sublime How To](https://www.sublimetext.com/docs/2/indentation.html), Have a different text editor? [Add your How To in the issues section](https://github.com/wvuweb/hammer/issues). 
 * The mock_data.yml file in Slate and CleanSlate themes are similar but not the same, know the differences. [Mock Data Differences](https://github.com/wvuweb/hammer/wiki/Mock-Data-FTW#fundamental-differences)
-* [Faker](https://github.com/stympy/faker) is supported in Hammer. [Faker](https://github.com/stympy/faker) makes your life easier and fun. [Using Faker in Hammer](http://example.com)
+* Embeddable Ruby and [Faker](https://github.com/stympy/faker) Objects are supported in Hammer.  Embeddable Ruby makes menu creation and other "looping" code easy. [Faker](https://github.com/stympy/faker) makes filling out lorem ipsum content blocks easier and fun. [Using Embeddable Code in Hammer](https://github.com/wvuweb/hammer/wiki/Mock-Data-FTW#embedable-code)
 
 ### Advanced Topics:
 
