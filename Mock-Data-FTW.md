@@ -4,7 +4,7 @@ You can fix this: [Textmate How To](http://manual.macromates.com/en/working_with
 
 ###So you've used mock_builder before?  Awesome, if not no worries...
 
-If you are familar with [Mock Builder v2](https://github.com/wvuweb/mock_builder "Mock Builder v2") this `mock_data.yml` file will look familar if not identical to your previous usage.  
+If you are familar with [Mock Builder v2](https://github.com/wvuweb/mock_builder "Mock Builder v2") the Hammer  `mock_data.yml` file will look familiar if not identical to you right off the bat, However there are some differences you should be aware of.  
 
 [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data-FTW#basic-example-of-a-mock_datayml-file)
 
