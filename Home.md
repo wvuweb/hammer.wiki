@@ -3,7 +3,7 @@
 
 Advanced Topics:
 
-[Livereload using Gulp.](http://example.com)
+[Livereload using Gulp.](https://github.com/wvuweb/hammer/wiki/Gulp---Task-Runner)
 
 [Livereload using Grunt.](http://example.com)
 
