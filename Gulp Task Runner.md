@@ -78,7 +78,7 @@ Example includes gulp-sass, gulp-browsersync, and gulp-autoprefixer.  Make sure 
 ```javascript
 var gulp = require('gulp'),
   sass = require('gulp-sass'),
-  browserSync = require('browser-sync');
+  browserSync = require('browser-sync'),
   prefix = require('gulp-autoprefixer');
   
 // Compile Our Sass
