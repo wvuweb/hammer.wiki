@@ -12,6 +12,9 @@
 
 4. Create a basic Gruntfile.js in your themes root (this might be out of date when you read this, please reference [Grunt's Homepage](http://gruntjs.com/getting-started))
 
+
+    In the following `Gruntfile`, project metadata is imported into the Grunt config from the project's `package.json` file and the `grunt-contrib-uglify` plugin's uglify task is configured to minify a source file and generate a banner comment dynamically using that metadata. When grunt is run on the command line, the uglify task will be run by default.
+
 ```javascript
 module.exports = function(grunt) {
 
