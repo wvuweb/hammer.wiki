@@ -13,7 +13,7 @@ Hammer is all about mock data.  Mock data allows you to "pre-fill" content that 
 #### Things to know about Hammer
 
 * Your Text Editor must be set to "Space" tabs, using 2 spaces distance. [Textmate How To](http://manual.macromates.com/en/working_with_text#using_spaces_instead_of_tabs),  [Sublime How To](https://www.sublimetext.com/docs/2/indentation.html), Have a different text editor? [Add your HowTo in the issues section](https://github.com/wvuweb/hammer/issues). 
-* mock_data.yml in Slate and CleanSlate themes are similar but not the same, know the differences. [Mock Data Examples](http://example.com)
+* The mock_data.yml file in Slate and CleanSlate themes are similar but not the same, know the differences. [Mock Data Examples](http://example.com)
 * Faker is supported in Hammer. Faker makes your life easier and fun. [Learn more about Faker](https://github.com/stympy/faker)  [Using Faker in Hammer](http://example.com)
 
 ### Advanced Topics:
