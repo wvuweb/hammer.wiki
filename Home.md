@@ -2,7 +2,7 @@
 
 ### Installation
 
-To get moving on Hammer, you'll obviously want to install it first. Oh you've already done that great, if not here are the links again.
+To get your grove on with Hammer, you'll obviously want to install it first. Oh you've already done that great, if not here are the links again.
 
 [Install Hammer on Mac OSX](https://github.com/wvuweb/hammer/wiki/Mac-OSX-Install)
 
