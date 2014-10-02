@@ -1,7 +1,7 @@
 ##Get Grunting with Grunt
 
 1. Install [NodeJS](http://nodejs.org)
-2. First initialize `package.json` in your themes root with the following command:
+2. Then initialize `package.json` in your themes root with the following command:
 
     `npm init`
 
