@@ -1,14 +1,16 @@
 ##Getting Started with Grunt
 
-Init `package.json` in your themes root by running and following the prompts:
+1. Init `package.json` in your themes root with the following command:
 
-`npm init`
+    `npm init`
 
-Install grunt as a development dependency:
+2. Follow the prompts and fill out the appropriate information.
 
-`npm install grunt --save-dev`
+3. Install grunt as a development dependency:
 
-Create a basic Gruntfile.js in your themes root (this might be out of date when you read this, please reference [Grunt's Homepage](http://gruntjs.com/getting-started))
+    `npm install grunt --save-dev`
+
+4. Create a basic Gruntfile.js in your themes root (this might be out of date when you read this, please reference [Grunt's Homepage](http://gruntjs.com/getting-started))
 
 ```javascript
 module.exports = function(grunt) {
