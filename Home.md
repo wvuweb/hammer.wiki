@@ -10,6 +10,8 @@
 
 Hammer is all about mock data.  Mock data allows you to "pre-fill" content that would normally be handled by CleanSlate CMS.  This allows you to quickly iterate on designs and test real content before taking your template live.
 
+[A deeper dive into Mock Data](http://example.com)
+
 #### Things to know about Hammer
 
 * Your Text Editor must be set to "Space" tabs, using 2 spaces distance. [Textmate How To](http://manual.macromates.com/en/working_with_text#using_spaces_instead_of_tabs),  [Sublime How To](https://www.sublimetext.com/docs/2/indentation.html), Have a different text editor? [Add your How To in the issues section](https://github.com/wvuweb/hammer/issues). 
