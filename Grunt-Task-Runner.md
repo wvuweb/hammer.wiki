@@ -1,4 +1,4 @@
-##Getting Started with Grunt
+##Get Grunting with Grunt
 
 1. Init `package.json` in your themes root with the following command:
 
