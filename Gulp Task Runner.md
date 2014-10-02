@@ -10,21 +10,21 @@
 
 ####Gulp claims that it is:
 
-####Easy to use
+    ####Easy to use
 
-By preferring code over configuration, gulp keeps simple things simple and makes complex tasks manageable.
+    By preferring code over configuration, gulp keeps simple things simple and makes complex tasks manageable.
 
-####Efficient
+    ####Efficient
 
-By harnessing the power of node's streams you get fast builds that don't write intermediary files to disk.
+    By harnessing the power of node's streams you get fast builds that don't write intermediary files to disk.
 
-####High Quality
+    ####High Quality
 
-gulp's strict plugin guidelines assure plugins stay simple and work the way you expect.
+    gulp's strict plugin guidelines assure plugins stay simple and work the way you expect.
 
-####Easy to Learn
+    ####Easy to Learn
 
-With a minimal API surface, you can pick up gulp in no time. Your build works just like you envision it: a series of streaming pipes.
+    With a minimal API surface, you can pick up gulp in no time. Your build works just like you envision it: a series of streaming pipes.
 
 ##Sounds good! How do I get started?
 
