@@ -10,7 +10,7 @@
 
 Hammer is all about mock data.  Mock data allows you to "pre-fill" content that would normally be handled by CleanSlate CMS.  This allows you to quickly iterate on designs and test real content before taking your template live.
 
-[A deeper dive into Mock Data](http://example.com)
+[A deeper dive into Mock Data](https://github.com/wvuweb/hammer/wiki/Mock-Data-FTW)
 
 #### Things to know about Hammer
 
