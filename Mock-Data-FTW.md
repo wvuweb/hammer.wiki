@@ -66,7 +66,9 @@ editable_region:
   main: |
     <%= Faker.paragraphs(2) %>
   contact: |
-     <p><%= Faker.name %>
+     <div class="name"><a href="mailto:<%= Faker::Internet.email %>"><%= Faker::Name.name %></a></div>
+     <div class="title"><%= Faker::Name.title %></div>
+     <div class="addr"><%= Faker::Address.street_address %> <%= Faker::Address.city %> <%= Faker::Address.zip %></div>
 ```
 
 ####Advanced Functionality
