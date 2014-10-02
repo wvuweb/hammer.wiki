@@ -43,6 +43,7 @@ often times used to generate different menus based on the user navigating child 
 ####Embedable Code
 Hammer `mock_data.yml` can also use Ruby code to [manipulate strings](http://www.tutorialspoint.com/ruby/ruby_strings.htm "Ruby Strings") or create menus as well as Faker objects: <https://github.com/stympy/faker> to auto generate words, paragraphs and sentences.
 
+***Embedded Ruby***
 **Example of embedded ruby code in an ancestor_menu tag**
 ```yaml
 ancestor_menu: |
