@@ -54,6 +54,15 @@ ancestor_menu: |
   </ul>
 ```
 
+***Faker***
+
+**Faker example**
+```yaml
+editable_region:
+  main: |
+    <%= Faker.paragraphs(2) %>
+```
+
 ####Advanced Functionality
 
 ***livereload*** key is an Advanced topic covered in further detail in the [Gulp](https://github.com/wvuweb/hammer/wiki/Gulp---Task-Runner) and [Grunt](https://github.com/wvuweb/hammer/wiki/Grunt-Task-Runner) task runner sections of the [Wiki](http://github.com/wvuweb/hammer/wiki "Link this to the wiki").  With this key you can enable javascript task runners such as grunt and gulp, to reload the page as you develop and save files.
