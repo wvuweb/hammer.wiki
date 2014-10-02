@@ -41,9 +41,9 @@ often times used to generate different menus based on the user navigating child 
 `<r:select_html/>` `<r:pagination/>` and other related supporing tags.
 
 ####Embedable Code
-Hammer `mock_data.yml` can also use Ruby code to [manipulate strings](http://www.tutorialspoint.com/ruby/ruby_strings.htm "Ruby Strings") or create menus as well as Faker objects: <https://github.com/stympy/faker> to auto generate words, paragraphs and sentences.
 
 ***Embedded Ruby***
+Hammer `mock_data.yml` can also use Ruby code to [manipulate strings](http://www.tutorialspoint.com/ruby/ruby_strings.htm "Ruby Strings") or create menus as well as [Faker objects](https://github.com/stympy/faker) to auto generate words, paragraphs and sentences.
 
 **Example of embedded ruby code in an ancestor_menu tag**
 
@@ -59,12 +59,14 @@ ancestor_menu: |
 
 ***Faker***
 
-**Faker example**
+**Faker example that would auto generate paragraphs, names, titles, etc...**
 
 ```yaml
 editable_region:
   main: |
     <%= Faker.paragraphs(2) %>
+  contact: |
+     <p><%= Faker.name %>
 ```
 
 ####Advanced Functionality
