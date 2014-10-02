@@ -26,7 +26,7 @@ Hammer is all about mock data.  Mock data allows you to "pre-fill" content that 
 
 Javascript task runners smooth out your workflow, taking the repetitive tasks off your shoulders.  If there is one thing you should learn how to work with for the future of web development, they are a good place to start.  Here is how to integrate the two most popular task runners with Hammer:
 
-[Using Hammer with Gulp.](https://github.com/wvuweb/hammer/wiki/Gulp---Task-Runner)
+[Using Hammer with Gulp.](https://github.com/wvuweb/hammer/wiki/Gulp-Task-Runner)
 
 [Using Hammer with Grunt.](https://github.com/wvuweb/hammer/wiki/Grunt-Task-Runner)
 
