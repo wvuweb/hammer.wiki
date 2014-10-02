@@ -78,6 +78,40 @@ editable_region:
 
 ***browsersync*** key is an Advanced topic covered in further detail in the [Gulp](https://github.com/wvuweb/hammer/wiki/Gulp---Task-Runner) and [Grunt](https://github.com/wvuweb/hammer/wiki/Grunt-Task-Runner) task runner sections of the [Wiki](http://github.com/wvuweb/hammer/wiki "Link this to the wiki").  With this key you can enable javascript task runners such as grunt and gulp, to reload the page as you develop.  BrowserSync advantage over livereload is that it allows a connection to other devices through sockets and a shared internet connection allowing you to see your updates on a mobile phone and tablet as you develop. 
 
+####Livereload
+```yaml
+livereload: true
+```
+
+####Browsersync
+
+The configuration below is the setup for browsersync.  Browsersync expects injected javascript into the html.  This bit of javascript code included in the mock_data.yml file would build a javascript tag that browsersync expects. 
+
+**Note:** The code below contains a version identifier for browsersyncs javascript.  This was copied at the time of the writing but may not be the version you ultimately install.  You will need modify this code based on the versioning of browsersync you install.
+
+```yaml
+browsersync: true
+browsersync-data: |
+  var head = document.getElementsByTagName('head')[0];
+  var script = document.createElement('script');
+  script.setAttribute("defer", "defer");
+  script.type = 'text/javascript';
+  var src= '//HOST:3000/socket.io/socket.io.js';
+  script.src = src.replace(/HOST/g, location.hostname);
+  head.appendChild(script);
+
+  var head = document.getElementsByTagName('head')[0];
+  var script = document.createElement('script');
+  script.setAttribute("defer", "defer");
+  script.type = 'text/javascript';
+  var src= '//HOST:3001/client/browser-sync-client.0.9.1.js';
+  script.src = src.replace(/HOST/g, location.hostname);
+  head.appendChild(script);
+```
+
+
+##Basic Example of a `mock_data.yml` file
+
 **Example:** Mock data file for cleanslate/hammer
 
 ```yaml
@@ -173,35 +207,4 @@ blog:
         <p><%= Faker::Lorem.paragraph(5) %></p>
         <p><%= Faker::Lorem.paragraph(3) %></p>
       published_at: 5 days ago
-```
-
-####Livereload
-```yaml
-livereload: true
-```
-
-####Browsersync
-
-The configuration below is the setup for browsersync.  Browsersync expects injected javascript into the html.  This bit of javascript code included in the mock_data.yml file would build a javascript tag that browsersync expects. 
-
-**Note:** The code below contains a version identifier for browsersyncs javascript.  This was copied at the time of the writing but may not be the version you ultimately install.  You will need modify this code based on the versioning of browsersync you install.
-
-```yaml
-browsersync: true
-browsersync-data: |
-  var head = document.getElementsByTagName('head')[0];
-  var script = document.createElement('script');
-  script.setAttribute("defer", "defer");
-  script.type = 'text/javascript';
-  var src= '//HOST:3000/socket.io/socket.io.js';
-  script.src = src.replace(/HOST/g, location.hostname);
-  head.appendChild(script);
-
-  var head = document.getElementsByTagName('head')[0];
-  var script = document.createElement('script');
-  script.setAttribute("defer", "defer");
-  script.type = 'text/javascript';
-  var src= '//HOST:3001/client/browser-sync-client.0.9.1.js';
-  script.src = src.replace(/HOST/g, location.hostname);
-  head.appendChild(script);
 ```
