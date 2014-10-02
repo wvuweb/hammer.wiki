@@ -1,5 +1,11 @@
 # Hammer Time!
 
+### Installation
+
+[Install Hammer on Mac OSX](http://www.example.com)
+
+[Install Hammer on Windows](http://www.example.com)
+
 
 Advanced Topics:
 
