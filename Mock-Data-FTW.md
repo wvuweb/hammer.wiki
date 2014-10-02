@@ -1,10 +1,10 @@
-**Warning: your text editor must be set to space based tabs at (2 spaces) or you will have issues editing your `mock_data.yml` file**
+##Warning: your text editor must be set to space based tabs at (2 spaces) or you will have issues editing your `mock_data.yml` file
 
 [Textmate How To](http://manual.macromates.com/en/working_with_text#using_spaces_instead_of_tabs),  [Sublime How To](https://www.sublimetext.com/docs/2/indentation.html), Have a different text editor? [Add your How To in the issues section](https://github.com/wvuweb/hammer/issues). 
 
 If you are familar with [Mock Builder v2](https://github.com/wvuweb/mock_builder "Mock Builder v2") this `mock_data.yml` file will look familar if not identical to your previous usage.  
 
-There are some fundemental differences however.
+###There are some fundemental differences however.
 
 ***livereload*** key is an Advanced topic covered in further detail in the [Gulp](https://github.com/wvuweb/hammer/wiki/Gulp---Task-Runner) and [Grunt](https://github.com/wvuweb/hammer/wiki/Grunt-Task-Runner) task runner sections of the [Wiki](http://github.com/wvuweb/hammer/wiki "Link this to the wiki").  With this key you can enable javascript task runners such as grunt and gulp, to reload the page as you develop and save files.
 
