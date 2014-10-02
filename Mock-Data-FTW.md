@@ -141,12 +141,17 @@ blog:
       published_at: 5 days ago
 ```
 
-**Livereload**
+####Livereload
 ```yaml
 livereload: true
 ```
 
-**Browsersync**
+####Browsersync
+
+The configuration below is the setup for browsersync.  Browsersync expects injected javascript into the html.  This bit of javascript code included in the mock_data.yml file would build a javascript tag that browsersync expects. 
+
+**Note:** The code below contains a version identifier for browsersyncs javascript.  This was copied at the time of the writing but may not be the version you ultimately install.  You will need modify this code based on the versioning of browsersync you install.
+
 ```yaml
 browsersync: true
 browsersync-data: |
