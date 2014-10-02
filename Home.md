@@ -6,9 +6,17 @@
 
 [Install Hammer on Windows](https://github.com/wvuweb/hammer/wiki/Windows-Install)
 
+### Mock Data
+
+Hammer is all about mock data.  Mock data allows you to "pre-fill" content that would normally be handled by CleanSlate CMS.  This allows you to quickly iterate on designs and test real content before taking your template live.
+
+#### Things to know about Hammer
+
+* Your Text Editor must be set to "Space" tabs, using 2 spaces distance. [Textmate HowTo](http://example.com),[Sublime HowTo](http://example.com), Have a different text editor? [Add your HowTo in the issues section](https://github.com/wvuweb/hammer/issues). 
+* mock_data.yml in Slate and CleanSlate themes are similar but not the same, know the differences. [Mock Data Examples](http://example.com)
+* Faker is supported in Hammer. Faker makes your life easier and fun. [Learn more about Faker](https://github.com/stympy/faker)  [Using Faker in Hammer](http://example.com)
 
 ### Advanced Topics:
-
 
 ####Javascript Task Runners
 
