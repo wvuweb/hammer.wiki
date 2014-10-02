@@ -10,9 +10,12 @@
 ### Advanced Topics:
 
 
-####LiveReload
-[Livereload using Gulp.](https://github.com/wvuweb/hammer/wiki/Gulp---Task-Runner)
+####Javascript Task Runners
 
-[Livereload using Grunt.](https://github.com/wvuweb/hammer/wiki/Grunt-Task-Runner)
+Javascript task runners make your life easier.  Here is how to integrate them with Hammer:
+
+[Using Hammer with Gulp.](https://github.com/wvuweb/hammer/wiki/Gulp---Task-Runner)
+
+[Using Hammer with Grunt.](https://github.com/wvuweb/hammer/wiki/Grunt-Task-Runner)
 
 
