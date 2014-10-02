@@ -44,7 +44,9 @@ often times used to generate different menus based on the user navigating child 
 Hammer `mock_data.yml` can also use Ruby code to [manipulate strings](http://www.tutorialspoint.com/ruby/ruby_strings.htm "Ruby Strings") or create menus as well as Faker objects: <https://github.com/stympy/faker> to auto generate words, paragraphs and sentences.
 
 ***Embedded Ruby***
+
 **Example of embedded ruby code in an ancestor_menu tag**
+
 ```yaml
 ancestor_menu: |
   <% pages = %w(Page1 Page2 Page3 Page4 Page5) %>
@@ -58,6 +60,7 @@ ancestor_menu: |
 ***Faker***
 
 **Faker example**
+
 ```yaml
 editable_region:
   main: |
