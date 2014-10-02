@@ -140,3 +140,29 @@ blog:
         <p><%= Faker::Lorem.paragraph(3) %></p>
       published_at: 5 days ago
 ```
+
+**Livereload**
+```yaml
+livereload: true
+```
+
+**Browsersync**
+```yaml
+browsersync: true
+browsersync-data: |
+  var head = document.getElementsByTagName('head')[0];
+  var script = document.createElement('script');
+  script.setAttribute("defer", "defer");
+  script.type = 'text/javascript';
+  var src= '//HOST:3000/socket.io/socket.io.js';
+  script.src = src.replace(/HOST/g, location.hostname);
+  head.appendChild(script);
+
+  var head = document.getElementsByTagName('head')[0];
+  var script = document.createElement('script');
+  script.setAttribute("defer", "defer");
+  script.type = 'text/javascript';
+  var src= '//HOST:3001/client/browser-sync-client.0.9.1.js';
+  script.src = src.replace(/HOST/g, location.hostname);
+  head.appendChild(script);
+```
