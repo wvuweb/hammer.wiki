@@ -6,6 +6,8 @@ If you are familar with [Mock Builder v2](https://github.com/wvuweb/mock_builder
 
 ###Fundamental differences
 
+####New keys:
+
 ***shared_themes*** key refers to the *partial* radius tag:
 
 `<r:partial name="layouts/masthead--v1" theme="Code" />`
