@@ -4,6 +4,8 @@
 
 If you are familar with [Mock Builder v2](https://github.com/wvuweb/mock_builder "Mock Builder v2") this `mock_data.yml` file will look familar if not identical to your previous usage.  
 
+[Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data-FTW#basic-example-of-a-mock_datayml-file)
+
 ###Fundamental differences
 
 ####New keys:
