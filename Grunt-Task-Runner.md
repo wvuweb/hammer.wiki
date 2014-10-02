@@ -1,16 +1,17 @@
 ##Get Grunting with Grunt
 
-1. First initialize `package.json` in your themes root with the following command:
+1. Install [NodeJS](http://nodejs.org)
+2. First initialize `package.json` in your themes root with the following command:
 
     `npm init`
 
-2. Follow the prompts and fill out the appropriate information.
+3. Follow the prompts and fill out the appropriate information.
 
-3. Install grunt as a development dependency:
+4. Install grunt as a development dependency:
 
     `npm install grunt --save-dev`
 
-4. Create a basic `Gruntfile.js` in your themes root (this might be out of date when you read this, please reference [Grunt's Homepage](http://gruntjs.com/getting-started))
+5. Create a basic `Gruntfile.js` in your themes root (this might be out of date when you read this, please reference [Grunt's Homepage](http://gruntjs.com/getting-started))
 
 
     In the following `Gruntfile.js`, project metadata is imported into the Grunt config from the project's `package.json` file and the `grunt-contrib-uglify` plugin's uglify task is configured to minify a source file and generate a banner comment dynamically using that metadata. When grunt is run on the command line, the uglify task will be run by default.
