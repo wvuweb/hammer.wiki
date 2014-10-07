@@ -55,7 +55,7 @@ document.write("<script async src='//HOST:3000/browser-sync-client.1.3.5.js'><\/
 
 This `script` tag that gulp is telling you to copy is what you ultimately need.  **HOWEVER** For Hammer integration, and to make sure you do not commit code you do not want in your theme in your repo, do not put this directly in your theme.
 
-What you want to do is integrate this with your `mock_data.yml` file by following: [mock_data.yml with browsersync](https://github.com/wvuweb/hammer/wiki/3.-Mock-Data-FTW#browsersync)
+What you want to do is integrate this with your `mock_data.yml` file by following: [mock_data.yml with browsersync](https://github.com/wvuweb/hammer/wiki/Mock-Data#browsersync)
 
 **NOTE** The example shown again is versioned, and more then likely does not directly apply to the version you have installed. 
 
