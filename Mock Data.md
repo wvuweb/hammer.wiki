@@ -1,4 +1,5 @@
 ## Mock Data - For the Win!
+Mock data makes your life easier.
 
 ####Warning: your text editor must be set to space based tabs at (2 spaces) or you will have issues editing your `mock_data.yml` file
 
