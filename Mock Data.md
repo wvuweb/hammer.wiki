@@ -148,6 +148,13 @@ page:
   title: "This is the best Test page ever!"
   alternate_name: "Some other name"
   depth: 1
+  content:
+    shared_content: |
+      <p><%= Faker::Lorem.paragraph(2) %></p>
+      <p><%= Faker::Lorem.paragraph(2) %></p>
+    shared_content_2: |
+      <p><%= Faker::Lorem.paragraph(2) %></p>
+      <p><%= Faker::Lorem.paragraph(2) %></p>
 
 if_page_depth_eq: 1
 if_page_depth_gt: 1
@@ -177,23 +184,6 @@ ancestor_menu: |
       <li><a href="#"><%= page %></a></li>
     <% end %>
   </ul>
-page:
-  id: 2
-  name: <%= Faker::Company.bs.capitalize %>
-  slug: "test_page_2"
-  meta_description: "Hello World"
-  title: "This is the best Test page ever!"
-  alternate_name: "Some other name"
-  depth: 1
-  template:
-    name: "helloworld"
-  content:
-    shared_content: |
-      <p><%= Faker::Lorem.paragraph(2) %></p>
-      <p><%= Faker::Lorem.paragraph(2) %></p>
-    shared_content_2: |
-      <p><%= Faker::Lorem.paragraph(2) %></p>
-      <p><%= Faker::Lorem.paragraph(2) %></p>
 
 blog:
   name: Blog Name
