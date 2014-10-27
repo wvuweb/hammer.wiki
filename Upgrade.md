@@ -1,9 +1,15 @@
 # Upgrade yo stuff!
 
 ##Mac OSX 
+
+Kill your hammer process if currently running: `control + C`
+
 `cd ~/Sites/hammer && git pull && bundle install && hammer`
 
 ##Windows
+
+Kill your hammer process if currently running by closing the command prompt window.
+
 ```
 cd C:
 cd /Users/{{user}}/Documents/hammer
