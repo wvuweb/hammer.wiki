@@ -106,7 +106,7 @@ Gulp is all about the tasks.  These tasks usually do 3 common things.
 1. Process the file in some way
 1. Output the file to a "distributable" destination.
 
-Lets dissect a super basic sass compilation task:
+Lets dissect a super basic `sass()` compilation task:
 
 ```
 // Compile Our Sass
