@@ -29,8 +29,8 @@ var gulp = require('gulp'),
 // Compile Our Sass
 gulp.task('sass', function() {
   gulp.src(
-    ['scss/*.scss',
-    'scss/**/*.scss'])
+    ['./scss/*.scss',
+    './scss/**/*.scss'])
     .pipe(sass())
     .pipe(prefix("last 1 version", "> 1%", "ie 8", "ie 7", { cascade: true }))
     .pipe(gulp.dest('stylesheets'))
@@ -45,8 +45,8 @@ gulp.task('reload', function () {
 gulp.task('watch', function () {
   gulp.watch(['**/*.html','**/*.yml'],['reload']);
   gulp.watch(
-    ['scss/*.scss',
-    'scss/**/*.scss'], 
+    ['./scss/*.scss',
+    './scss/**/*.scss'], 
     ['sass']);
 });
 
@@ -67,8 +67,8 @@ var gulp = require('gulp'),
 // Compile Our Sass
 gulp.task('sass', function() {
   gulp.src(
-    ['scss/*.scss',
-    'scss/**/*.scss'])
+    ['./scss/*.scss',
+    './scss/**/*.scss'])
     .pipe(sass())
     .pipe(prefix("last 1 version", "> 1%", "ie 8", "ie 7", { cascade: true }))
     .pipe(gulp.dest('stylesheets'))
@@ -90,10 +90,43 @@ gulp.task('browser-sync', function() {
 gulp.task('watch', function () {
   gulp.watch(['**/*.html','**/*.yml'],['reload']);
   gulp.watch(
-    ['scss/*.scss',
-    'scss/**/*.scss'], 
+    ['./scss/*.scss',
+    './scss/**/*.scss'], 
     ['sass']);
 });
 
 gulp.task('default', ['sass','browser-sync',,'watch']);
 ```
+
+### Understanding Gulp Tasks
+
+Gulp is based on tasks.  These tasks usually do 3 common things.
+
+1. Read a file from a source destination
+1. Process the read file
+1. Output the file to a "distributable" destination.
+
+Lets dissect a super basic sass compilation task:
+
+```
+// Compile Our Sass
+gulp.task('sass', function() {
+  gulp.src([
+    './scss/*.scss',
+    './scss/**/*.scss'
+    ])
+    .pipe(sass())
+    .pipe(gulp.dest('stylesheets'));
+});
+```
+
+The first line above is the declaration of the task.  In this line you are naming the task then passing it an anonymous function.  `gulp.task('sass')` is the name of the task.
+
+The second line tells the task that it will be reading from some source files.  `gulp.src`.
+
+`gulp.src()` takes 1 string argument, which can be in the following formats:
+
+1. a path string: `./scss/somefile.scss`
+1. a path [glob](http://en.wikipedia.org/wiki/Glob_(programming)): `./scss/**/*.scss` 
+1. or an [array](http://en.wikipedia.org/wiki/Array) of path strings and path globs: `['./scss/randomfile.scss,','./otherlocation/file.scss']`
+
