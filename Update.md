@@ -1,5 +1,7 @@
 # Update yo stuff!
 
+If you want the new hotness follow the instructions below.
+
 ##Mac OSX 
 
 ![mac osx update view](http://i.imgur.com/fwqG6q8.png)
