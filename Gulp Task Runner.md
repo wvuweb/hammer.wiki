@@ -173,3 +173,13 @@ gulp.task('sass', function () {
 ```
 
 Now `secondTask` will run after `sass` is complete.
+
+#### The Default task
+
+Now that you understand a bit about chaining task the default task may make a bit more sense.
+
+The default task is run when the `gulp` command is run from the command line.  Think of it as the control for all the common task you want to run every time you load up `gulp`
+
+```
+gulp.task('default', ['sass','watch']);
+```
