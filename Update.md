@@ -14,6 +14,7 @@ Kill your hammer process if currently running: `control + C`
 
 Kill your hammer process if currently running by closing the command prompt window, and open a new command prompt (not to be confused with the hammer batch file).
 
+Run each of the commands below **one** at a time
 ```
 cd C:
 cd /Users/{{user}}/Documents/hammer
