@@ -71,7 +71,7 @@ gulp.task('sass', function() {
     './scss/**/*.scss'])
     .pipe(sass())
     .pipe(prefix("last 1 version", "> 1%", "ie 8", "ie 7", { cascade: true }))
-    .pipe(gulp.dest('stylesheets'))
+    .pipe(gulp.dest('./stylesheets'))
     .pipe(browserSync.reload({stream:true}));
 });
 
@@ -116,7 +116,7 @@ gulp.task('sass', function() {
     './scss/**/*.scss'
     ])
     .pipe(sass())
-    .pipe(gulp.dest('stylesheets'));
+    .pipe(gulp.dest('./stylesheets'));
 });
 ```
 
@@ -130,3 +130,12 @@ The second line tells the task that it will be reading from some source files.  
 1. a path [glob](http://en.wikipedia.org/wiki/Glob_(programming)): `./scss/**/*.scss` 
 1. or an [array](http://en.wikipedia.org/wiki/Array) of path strings and path globs: `['./scss/randomfile.scss','./otherlocation/**/*.scss']`
 
+The next line following the `gulp.src()` and its arguments is `.pipe()` which passes the output src to the next function. `.pipe()` accepts 1 argument usually in the form of another `function()`
+
+In this case we are passing the file contents into the `sass()` function.  This `sass()` function is what compresses your `*.scss` files into css.
+
+Now gulp needs to do something with this newly created `css`.  Again a `.pipe()` function passes the new css content to a new function `gulp.dest()`
+
+`gulp.dest` takes 1 string argument, which is a folder path (ie `./stylesheets`)
+
+At this point gulp now "writes" the contents of the `sass()` compression of the `gulp.src()` `*.scss` files into the directory of `gulp.dest()` of `./stylesheets`.
