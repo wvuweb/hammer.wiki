@@ -10,6 +10,7 @@ Kill your hammer process if currently running: `control + C`
 
 `cd ~/Sites/hammer && git pull && bundle install && hammer`
 
+**NOTE:** If you run into any errors, open Xcode and [agree to their license agreement](https://qiita-image-store.s3.amazonaws.com/0/11852/e41d9f04-1bcc-46f6-878c-78016a24f601.png). Then re-run the command above.
 ##Windows
 
 ![windows update view](http://i.imgur.com/rR0XaLZ.png)
