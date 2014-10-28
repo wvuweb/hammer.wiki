@@ -120,7 +120,7 @@ gulp.task('sass', function() {
 });
 ```
 
-The first line in the above code snippet is the declaration of the task.  In this line you are naming the task then passing it an anonymous function.  `gulp.task('sass')` is the name of the task.
+The first line in the above code snippet is the declaration of the task.  In this line you are naming the task then passing it an anonymous function.  `gulp.task('sass'...` is the name of the task.
 
 The second line tells the task that it will be reading from some source files.  `gulp.src`.
 
