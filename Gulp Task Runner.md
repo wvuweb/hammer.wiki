@@ -36,7 +36,7 @@ With a minimal API surface, you can pick up gulp in no time. Your build works ju
 ####Gulpfile example 1:
 Example includes gulp-sass, gulp-livereload, and gulp-autoprefixer.  Make sure to install those plugins first.
 
-`npm install gulp-{plugin-name} --save-dev` in the root of your theme.
+`npm install {plugin-name} --save-dev` in the root of your theme.
 
 ```javascript
 var gulp = require('gulp'),
@@ -74,7 +74,7 @@ gulp.task('default', ['sass','watch']);
 ####Gulpfile example 2:
 Example includes gulp-sass, browser-sync, and gulp-autoprefixer.  Make sure to install those plugins first.
 
-`npm install gulp-{plugin-name} --save-dev` in the root of your theme.
+`npm install {plugin-name} --save-dev` in the root of your theme.
 
 ```javascript
 var gulp = require('gulp'),
