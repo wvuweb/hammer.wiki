@@ -72,9 +72,10 @@ gulp.task('default', ['sass','watch']);
 ```
 
 ####Gulpfile example 2:
-Example includes gulp-sass, gulp-browsersync, and gulp-autoprefixer.  Make sure to install those plugins first.
+Example includes gulp-sass, browser-sync, and gulp-autoprefixer.  Make sure to install those plugins first.
 
 `npm install gulp-{plugin-name} --save-dev` in the root of your theme.
+
 ```javascript
 var gulp = require('gulp'),
   sass = require('gulp-sass'),
@@ -98,12 +99,10 @@ gulp.task('reload', function () {
 });
 
 gulp.task('browser-sync', function() {
-    browserSync.init(null, {
-      proxy: {
-        host: "localhost",
-        port: 2000
-      }
-    });
+  browserSync({
+    logConnections: true,
+    logSnippet: false
+  });
 });
 
 gulp.task('watch', function () {
@@ -114,5 +113,5 @@ gulp.task('watch', function () {
     ['sass']);
 });
 
-gulp.task('default', ['sass','watch']);
+gulp.task('default', ['sass','browser-sync',,'watch']);
 ```
