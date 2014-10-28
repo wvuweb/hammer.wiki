@@ -8,24 +8,6 @@
 
 [Gulp](https://github.com/gulpjs/gulp "Gulp") allows you to livereload your theme as you develop.  As long as you install the [gulp-livereload](https://github.com/vohof/gulp-livereload "gulp-livereload") plugin, or [browsersync + gulp](http://www.browsersync.io/docs/gulp/ "browsersync").  This allows for very fast iteration in theme development without the need for a static html site.
 
-####Gulp claims that it is:
-
-####Easy to use
-
-By preferring code over configuration, gulp keeps simple things simple and makes complex tasks manageable.
-
-####Efficient
-
-By harnessing the power of node's streams you get fast builds that don't write intermediary files to disk.
-
-####High Quality
-
-gulp's strict plugin guidelines assure plugins stay simple and work the way you expect.
-
-####Easy to Learn
-
-With a minimal API surface, you can pick up gulp in no time. Your build works just like you envision it: a series of streaming pipes.
-
 ##Sounds good! How do I get started?
 
 1. Install [Node](http://nodejs.org)
