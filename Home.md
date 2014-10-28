@@ -4,6 +4,11 @@
 <img src="http://media0.giphy.com/media/3s7nLx9Gxhf32/giphy.gif" alt="too legit to quit!" height="50px" />
 <img src="http://media0.giphy.com/media/3s7nLx9Gxhf32/giphy.gif" alt="too legit to quit!" height="50px" />
 <img src="http://media0.giphy.com/media/3s7nLx9Gxhf32/giphy.gif" alt="too legit to quit!" height="50px" />
+<img src="http://media0.giphy.com/media/3s7nLx9Gxhf32/giphy.gif" alt="too legit to quit!" height="50px" />
+<img src="http://media0.giphy.com/media/3s7nLx9Gxhf32/giphy.gif" alt="too legit to quit!" height="50px" />
+<img src="http://media0.giphy.com/media/3s7nLx9Gxhf32/giphy.gif" alt="too legit to quit!" height="50px" />
+<img src="http://media0.giphy.com/media/3s7nLx9Gxhf32/giphy.gif" alt="too legit to quit!" height="50px" />
+
 ### Installation
 
 To get your grove on with Hammer, you'll obviously want to install it first. Oh you've already done that great, if not here are the links again.
