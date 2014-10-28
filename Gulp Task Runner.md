@@ -183,3 +183,5 @@ The default task is run when the `gulp` command is run from the command line.  T
 ```
 gulp.task('default', ['sass','watch']);
 ```
+
+This task will run both the 'sass' and 'watch' tasks asynchronously.
