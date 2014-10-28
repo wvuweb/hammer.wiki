@@ -12,7 +12,7 @@ Kill your hammer process if currently running: `control + C`
 
 ![windows update view](http://i.imgur.com/rR0XaLZ.png)
 
-Kill your hammer process if currently running by closing the command prompt window, and open a new command prompt.
+Kill your hammer process if currently running by closing the command prompt window, and open a new command prompt (not to be confused with the hammer batch file).
 
 ```
 cd C:
