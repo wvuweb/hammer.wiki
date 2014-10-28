@@ -2,11 +2,15 @@
 
 ##Mac OSX 
 
+![mac osx update view](http://i.imgur.com/fwqG6q8.png)
+
 Kill your hammer process if currently running: `control + C`
 
 `cd ~/Sites/hammer && git pull && bundle install && hammer`
 
 ##Windows
+
+![windows update view](http://i.imgur.com/rR0XaLZ.png)
 
 Kill your hammer process if currently running by closing the command prompt window.
 
