@@ -100,10 +100,10 @@ gulp.task('default', ['sass','browser-sync',,'watch']);
 
 ### Understanding Gulp Tasks
 
-Gulp is based on tasks.  These tasks usually do 3 common things.
+Gulp is all about the tasks.  These tasks usually do 3 common things.
 
 1. Read a file from a source destination
-1. Process the read file
+1. Process the file in some way
 1. Output the file to a "distributable" destination.
 
 Lets dissect a super basic sass compilation task:
