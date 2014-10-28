@@ -1,4 +1,4 @@
-# Upgrade yo stuff!
+# Update yo stuff!
 
 ##Mac OSX 
 
