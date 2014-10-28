@@ -128,5 +128,5 @@ The second line tells the task that it will be reading from some source files.  
 
 1. a path string: `./scss/somefile.scss`
 1. a path [glob](http://en.wikipedia.org/wiki/Glob_(programming)): `./scss/**/*.scss` 
-1. or an [array](http://en.wikipedia.org/wiki/Array) of path strings and path globs: `['./scss/randomfile.scss,','./otherlocation/file.scss']`
+1. or an [array](http://en.wikipedia.org/wiki/Array) of path strings and path globs: `['./scss/randomfile.scss','./otherlocation/file.scss']`
 
