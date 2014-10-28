@@ -139,3 +139,37 @@ Now gulp needs to do something with this newly created `css`.  Again a `.pipe()`
 `gulp.dest` takes 1 string argument, which is a folder path (ie `./stylesheets`)
 
 At this point gulp now "writes" the contents of the `sass()` compression of the `gulp.src()` `*.scss` files into the directory of `gulp.dest()` of `./stylesheets`.
+
+#### Chaining tasks
+
+Let's say we have another task that depends on the `sass()` task we created above.
+
+```
+gulp.task('secondTask', ['sass'], function () {  
+  // this "secondTask" task will not start until
+  // the sync task is all done... or will it???...
+});
+```
+
+Actually the `sass` task in the above snippet will run synchronously to the `secondTask`.  This may not be what we intended.
+
+So how do we fix this?  Stream returning to the rescue:
+
+#####Stream 
+
+The example below `return`s the "stream" after the task is complete.
+
+**Note:** because the way `.pipe()` works you will notice the return is placed before the opening `gulp.src()` that is because the chained functions are effectively one command.
+
+```
+gulp.task('sass', function () {  
+    return  gulp.src([
+      './scss/*.scss',
+      './scss/**/*.scss'
+    ])
+      .pipe(sass())
+      .pipe(gulp.dest('./stylesheets'));
+});
+```
+
+Now `secondTask` will run after `sass` is complete.
