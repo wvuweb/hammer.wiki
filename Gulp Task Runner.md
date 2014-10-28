@@ -6,7 +6,7 @@
 
 ####What does it have to do with Hammer?
 
-[Gulp](https://github.com/gulpjs/gulp "Gulp") allows you to livereload your theme as you develop.  As long as you install the [gulp-livereload](https://github.com/vohof/gulp-livereload "gulp-livereload") plugin, or the [gulp-browsersync](https://github.com/shakyShane/gulp-browser-sync "gulp-browsersync") plugin.  This allows for very fast iteration in theme development without the need for a static html site.
+[Gulp](https://github.com/gulpjs/gulp "Gulp") allows you to livereload your theme as you develop.  As long as you install the [gulp-livereload](https://github.com/vohof/gulp-livereload "gulp-livereload") plugin, or [browsersync + gulp](http://www.browsersync.io/docs/gulp/ "browsersync").  This allows for very fast iteration in theme development without the need for a static html site.
 
 ####Gulp claims that it is:
 
