@@ -138,7 +138,10 @@ editable_region:
     <p>1111 WVU Road Suite 250 | P.O. Box 6202 | Morgantown, WV 26506-6202</p>
     <p><strong>Phone:</strong> 304.293.5600 | <strong>Fax:</strong> 304.293.8279 | <strong>Email:</strong> <a href="mailto:firstname.lastname@mail.wvu.edu">firstname.lastname@mail.wvu.edu</a></p>
 
-site_name: "Test Site"
+site:
+  id: 26
+  name: This is my site name
+  domain: domain.wvu.edu
 
 page:
   id: 2
