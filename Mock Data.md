@@ -140,8 +140,8 @@ editable_region:
 
 site:
   id: 26
-  name: This is my site name
-  domain: domain.wvu.edu
+  name: "This is my site name"
+  domain: "domain.wvu.edu"
 
 page:
   id: 2
