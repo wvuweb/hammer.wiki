@@ -13,6 +13,8 @@ If you are familar with [Mock Builder v2](https://github.com/wvuweb/mock_builder
 
 ###Fundamental differences
 
+Hammer allows embeddable ruby code as well as support for Faker objects, there are also several new keys that are important to getting your theme to populate the correct data.
+
 ####New keys:
 
 ***shared_themes*** key refers to the *partial* radius tag:
@@ -47,7 +49,7 @@ often times used to generate different menus based on the user navigating child 
 `<r:if_articles/>`
 `<r:select_html/>` `<r:pagination/>` and other related supporing tags.
 
-####Embedable Code
+####Embeddable Code
 
 Hammer `mock_data.yml` can also use Ruby code to [manipulate strings](http://www.tutorialspoint.com/ruby/ruby_strings.htm "Ruby Strings") or create menus as well as [Faker objects](https://github.com/stympy/faker) to auto generate words, paragraphs and sentences.
 
