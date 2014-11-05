@@ -13,7 +13,7 @@ If you are familar with [Mock Builder v2](https://github.com/wvuweb/mock_builder
 
 ###Fundamental differences
 
-Hammer allows embeddable ruby code as well as support for Faker objects, there are also several new keys that are important to getting your theme to populate the correct data.
+Hammer allows [embeddable Ruby code](https://github.com/wvuweb/hammer/wiki/Mock-Data#embeddable-code) as well as support for Faker objects, there are also several new keys that are important to getting your theme to populate the correct data.
 
 ####New keys:
 
