@@ -1,7 +1,7 @@
 ## Mock Data - For the Win!
 Mock data makes your life easier.
 
-####Warning: your text editor must be set to space based tabs at (2 spaces) or you will have issues editing your `mock_data.yml` file
+**Warning: your text editor must be set to space based tabs at (2 spaces) or you will have issues editing your `mock_data.yml` file **
 
 You can fix this: [Textmate How To](http://manual.macromates.com/en/working_with_text#using_spaces_instead_of_tabs),  [Sublime How To](https://www.sublimetext.com/docs/2/indentation.html), Have a different text editor? [Add your How To in the issues section](https://github.com/wvuweb/hammer/issues). 
 
@@ -11,25 +11,30 @@ If you are familar with [Mock Builder v2](https://github.com/wvuweb/mock_builder
 
 [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/3.-Mock-Data-FTW#basic-example-of-a-mock_datayml-file)
 
-###Fundamental differences
+####Fundamental differences
 
 Hammer allows [embeddable Ruby code](https://github.com/wvuweb/hammer/wiki/Mock-Data#embeddable-code) as well as support for Faker objects, there are also several new keys that are important to getting your theme to populate the correct data.
 
-####New keys:
+###New `mock_data.yml` keys:
 
-***shared_themes*** key refers to the *partial* radius tag:
+####shared_themes#### 
 
-`<r:partial name="layouts/masthead--v1" theme="Code" />`
+The `shared_themes:` key belongs to the `<r:partial />` radius tag:
 
-In this use case layouts/masthead--v1 partial exists in the Theme "Code"  The theme name must match the diretory in which the theme is located on local disk.  (ie.  ~/Sites/cleanslate_themes/code)
+`<r:partial name="layouts/masthead--v1" theme="code" />`
+
+In the above use case `layouts/masthead--v1` partial exists in the Theme `code`  It is **important** to note that the theme name must match the directory in which the theme is located on your local disk.  (ie.  ~/Sites/cleanslate_themes/code)
 
 `mock_data.yml` example:
 ```
 shared_themes:
   layouts__masthead--v1: "code"
 ```
+**Note**: `shared_themes` partial keys have a slightly weird syntax in that the `/` between `layouts` and `masthead` path gets converted to a double underscore `__`.  
 
-***editable_region*** key refers to the *editable_region* radius tag:
+####editable_region####
+
+The `editable_region:` key belongs to the `<r:editable_region />` radius tag:
 
 `<r:editable_region name="division-summary__header">`
 
@@ -42,14 +47,20 @@ editable_region:
 ```
 The content block of the `main` region can take the pipe parameter as well for using html output.
 
-***site_name*** key refers to the site name of the theme. (ie. Diversity, ITS, English)
+####site_name####
+The `site_name:` key refers to the site name of the theme. (ie. Diversity, ITS, English) and is the fill in for the `<r:site_name />` radius tag.
 
 `mock_data.yml` example:
 ```
 site_name: "My Awesome Site"
 ```
 
-***page*** key refers to the current page being viewed in hammer.  The keys under *page* mimic the basic radius tag accessible attributes of a cleanslate page:
+####page#### 
+The `page:` key refers to the **current page** being viewed in hammer.  
+
+The keys under `page:` mimic the basic radius tag attributes of a cleanslate page.  
+
+This include the following attributes:
 
 `id:, name:, slug:, meta_description:, title:, alternate_name:, depth:`
 
@@ -64,22 +75,33 @@ often times used to generate different menus based on the user navigating child 
 
 See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/3.-Mock-Data-FTW#basic-example-of-a-mock_datayml-file)
 
-***blog*** tags are still a work in progress. With that said the mock data example below will give you basic articles to view your design. Any advanced usage of blog tags may result in less then desirable results. Blog Tags included in this are as follows:
+####blog#### 
 
-`<r:blog:articles limit="{$limit}" page="{$page}" tags="{$tags}" tags_op="{$tags_op}" year="{$year}" month="{$month}" day="{$day}">`
-`<r:if_no_articles/>` 
-`<r:if_articles/>`
-`<r:select_html/>` `<r:pagination/>` and other related supporing tags.
+**Note:** The `blog:` keys are still a work in progress. Here there be dragons.
 
-See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/3.-Mock-Data-FTW#basic-example-of-a-mock_datayml-file)
+With that said the [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/3.-Mock-Data-FTW#basic-example-of-a-mock_datayml-file) file will give you and example of how to set up basic articles for you to mock up in your theme. 
 
-***get_page*** tags allow you to pull content from a specific page.  For more information see the [`get_page` tag example](https://github.com/wvuweb/hammer/wiki/Mock-Data#get_page-tag-example)
+Any further advanced usage of blog tags with hammer at this point may result in less then desirable results. 
 
-####Embeddable Code
+Blog Tags included in this are as follows:
+
+* `<r:blog:articles limit="{$limit}" page="{$page}" tags="{$tags}" tags_op="{$tags_op}" year="{$year}" month="{$month}" day="{$day}">`
+* `<r:if_no_articles/>` 
+* `<r:if_articles/>`
+* `<r:select_html/>` 
+* `<r:pagination/>`.
+
+
+####get_page#### 
+
+The `get_page:` key allow you to pull content from a specific page.  
+For more information see the [`get_page` tag example](https://github.com/wvuweb/hammer/wiki/Mock-Data#get_page-tag-example) below.
+
+##Embeddable Code
 
 Hammer `mock_data.yml` can also use Ruby code to [manipulate strings](http://www.tutorialspoint.com/ruby/ruby_strings.htm "Ruby Strings") or create menus as well as [Faker objects](https://github.com/stympy/faker) to auto generate words, paragraphs and sentences.
 
-***Embedded Ruby Code***
+###Embedded Ruby Code
 
 **Example of embedded ruby code in an ancestor_menu tag**
 
@@ -93,7 +115,7 @@ ancestor_menu: |
   </ul>
 ```
 
-***Faker***
+###Faker
 
 **Faker example that would auto generate paragraphs, names, titles, etc...**
 
@@ -107,7 +129,13 @@ editable_region:
      <div class="addr"><%= Faker::Address.street_address %> <%= Faker::Address.city %> <%= Faker::Address.zip %></div>
 ```
 
-####Advanced Functionality
+####Advanced Functionality/Preprocessors
+
+Get down with preprocessors:
+  
+[How to Gulp](https://github.com/wvuweb/hammer/wiki/Gulp-Task-Runner)
+
+[How to Grunt](https://github.com/wvuweb/hammer/wiki/Grunt-Task-Runner)
 
 ***livereload*** key is an Advanced topic covered in further detail in the [Gulp](https://github.com/wvuweb/hammer/wiki/5.-Gulp-Task-Runner) and [Grunt](https://github.com/wvuweb/hammer/wiki/4.-Grunt-Task-Runner) task runner sections of the [Wiki](http://github.com/wvuweb/hammer/wiki "Link this to the wiki").  With this key you can enable javascript task runners such as grunt and gulp, to reload the page as you develop and save files.
 
@@ -254,7 +282,7 @@ blog:
       published_at: 5 days ago
 ```
 
-###get_page tag example
+##Advanced `get_page` key example
 
 Say you have the following radius tag code:
 
