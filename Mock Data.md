@@ -49,7 +49,7 @@ often times used to generate different menus based on the user navigating child 
 `<r:if_articles/>`
 `<r:select_html/>` `<r:pagination/>` and other related supporing tags.
 
-***get_page** tags allow you to pull content from a specific page.  For more information see the [`get_page` tag example](https://github.com/wvuweb/hammer/wiki/Mock-Data#get_page-tag-example)
+***get_page*** tags allow you to pull content from a specific page.  For more information see the [`get_page` tag example](https://github.com/wvuweb/hammer/wiki/Mock-Data#get_page-tag-example)
 
 ####Embeddable Code
 
