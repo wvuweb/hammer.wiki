@@ -21,7 +21,14 @@ Hammer allows [embeddable Ruby code](https://github.com/wvuweb/hammer/wiki/Mock-
 
 `<r:partial name="layouts/masthead--v1" theme="Code" />`
 
-In this use case layouts/masthead--v1 partial exists in the Theme "Code"  The theme name must match how the theme is checked out from git on you local disk.  (ie.  ~/Sites/cleanslate_themes/code)
+In this use case layouts/masthead--v1 partial exists in the Theme "Code"  The theme name must match the diretory in which the theme is located on local disk.  (ie.  ~/Sites/cleanslate_themes/code)
+
+`mock_data.yml` example:
+```
+shared_themes:
+  layouts__masthead--v1: "code"
+```
+  
 
 ***editable_region*** key refers to the *editable_region* radius tag:
 
@@ -29,7 +36,19 @@ In this use case layouts/masthead--v1 partial exists in the Theme "Code"  The th
 
 In this use case the name of the editable region must exist under a editable_region parent key.  Unlike mock_builder hammer uses these parent keys to enable more flexibility in keys names for future radius tags that may later exist.
 
+`mock_data.yml` example:
+```
+editable_region:
+  main: "Lorem ipsum dolor sit amet"
+```
+The content block of the `main` region can take the pipe parameter as well for using html output.
+
 ***site_name*** key refers to the site name of the theme. (ie. Diversity, ITS, English)
+
+`mock_data.yml` example:
+```
+site_name: "My Awesome Site"
+```
 
 ***page*** key refers to the current page being viewed in hammer.  The keys under *page* mimic the basic radius tag accessible attributes of a cleanslate page:
 
