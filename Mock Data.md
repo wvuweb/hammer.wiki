@@ -49,6 +49,8 @@ often times used to generate different menus based on the user navigating child 
 `<r:if_articles/>`
 `<r:select_html/>` `<r:pagination/>` and other related supporing tags.
 
+***get_page** tags allow you to pull content from a specific page.  For more information see the [`get_page` tag example](http://google.com)
+
 ####Embeddable Code
 
 Hammer `mock_data.yml` can also use Ruby code to [manipulate strings](http://www.tutorialspoint.com/ruby/ruby_strings.htm "Ruby Strings") or create menus as well as [Faker objects](https://github.com/stympy/faker) to auto generate words, paragraphs and sentences.
