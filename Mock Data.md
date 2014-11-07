@@ -17,7 +17,7 @@ Hammer allows [embeddable Ruby code](https://github.com/wvuweb/hammer/wiki/Mock-
 
 ###New `mock_data.yml` keys:
 
-####shared_themes#### 
+####shared_themes
 
 The `shared_themes:` key belongs to the `<r:partial />` radius tag:
 
@@ -32,7 +32,7 @@ shared_themes:
 ```
 **Note**: `shared_themes` partial keys have a slightly weird syntax in that the `/` between `layouts` and `masthead` path gets converted to a double underscore `__`.  
 
-####editable_region####
+####editable_region
 
 The `editable_region:` key belongs to the `<r:editable_region />` radius tag:
 
@@ -55,7 +55,7 @@ The `site_name:` key refers to the site name of the theme. (ie. Diversity, ITS, 
 site_name: "My Awesome Site"
 ```
 
-####page#### 
+####page
 The `page:` key refers to the **current page** being viewed in hammer.  
 
 The keys under `page:` mimic the basic radius tag attributes of a cleanslate page.  
@@ -75,7 +75,7 @@ often times used to generate different menus based on the user navigating child 
 
 See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/3.-Mock-Data-FTW#basic-example-of-a-mock_datayml-file)
 
-####blog#### 
+####blog
 
 **Note:** The `blog:` keys are still a work in progress. Here there be dragons.
 
@@ -92,7 +92,7 @@ Blog Tags included in this are as follows:
 * `<r:pagination/>`.
 
 
-####get_page#### 
+####get_page
 
 The `get_page:` key allow you to pull content from a specific page.  
 For more information see the [`get_page` tag example](https://github.com/wvuweb/hammer/wiki/Mock-Data#get_page-tag-example) below.
