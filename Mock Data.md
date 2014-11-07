@@ -227,3 +227,34 @@ blog:
         <p><%= Faker::Lorem.paragraph(3) %></p>
       published_at: 5 days ago
 ```
+
+###get_page tag example
+
+Say you have the following radius tag code:
+
+```
+<r:get_page id="1234" >
+  <p><r: page_name /></p>
+</r:get_page>
+```
+
+You obviously would like to be able to mock this functionality in your theme.  Hammer however does have the concept of pages, so you can't "pull" content from a page that doesn't exist.  So in order to do this any content that exists inside of a `get_page` tag will work need to work like an editable region.  Allowing you to add the custom html you expect in your final code output so you can continue to work on your design.
+
+In order to do this you would need to add the following to your `mock_data.yml` file:
+
+```
+get_page:
+  1234: "Some content"
+```
+
+You can also use the 'pipe' and pass html and Faker objects for much more complex blocks.  The id attribute allows you to have several blocks of `get_page` content:
+
+```
+get_page:
+  1234: |
+    <p>Hello World</p>
+    <p><%= Faker.Lorem.paragraph(2) %></p>
+    <p><%= Faker.Lorem.paragraph(3) %></p>
+  1234: |
+    <h1>Yay for more content!</h1>
+```
