@@ -240,7 +240,7 @@ Say you have the following radius tag code:
 
 You obviously would like to be able to mock this functionality in your theme.  Hammer however does not have the concept of pages, so you can't "pull" content from a page that doesn't exist.  
 
-So in order to do this any content that exists inside of a `get_page` tag will work need to work like an editable region.  Allowing you to add the custom html you expect in your final code output so you can continue to work on your design.
+So in order to do this any content that exists inside of a `get_page` tag works like an editable region as far as hammer is concerned.  Allowing you to add the custom html you expect in your final code output so you can continue to work on your design.
 
 In order to do this you would need to add the following to your `mock_data.yml` file:
 
