@@ -62,12 +62,16 @@ and
 `<r:if_page_depth_eq page_depth="1">`
 often times used to generate different menus based on the user navigating child and parent pages within a site.  These keys will allow you to manipulate Hammers rendering of the current template view as if the user was ascending or descending pages.
 
+See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/3.-Mock-Data-FTW#basic-example-of-a-mock_datayml-file)
+
 ***blog*** tags are still a work in progress. With that said the mock data example below will give you basic articles to view your design. Any advanced usage of blog tags may result in less then desirable results. Blog Tags included in this are as follows:
 
 `<r:blog:articles limit="{$limit}" page="{$page}" tags="{$tags}" tags_op="{$tags_op}" year="{$year}" month="{$month}" day="{$day}">`
 `<r:if_no_articles/>` 
 `<r:if_articles/>`
 `<r:select_html/>` `<r:pagination/>` and other related supporing tags.
+
+See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/3.-Mock-Data-FTW#basic-example-of-a-mock_datayml-file)
 
 ***get_page*** tags allow you to pull content from a specific page.  For more information see the [`get_page` tag example](https://github.com/wvuweb/hammer/wiki/Mock-Data#get_page-tag-example)
 
