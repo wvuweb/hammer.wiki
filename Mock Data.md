@@ -95,7 +95,7 @@ Blog Tags included in this are as follows:
 ####get_page
 
 The `get_page:` key allow you to pull content from a specific page.  
-For more information see the [`get_page` tag example](https://github.com/wvuweb/hammer/wiki/Mock-Data#get_page-tag-example) below.
+For more information see the [`get_page` tag example](https://github.com/wvuweb/hammer/wiki/Mock-Data#advanced-get_page-key-example) below.
 
 ##Embeddable Code
 
