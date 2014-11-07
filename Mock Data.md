@@ -9,7 +9,7 @@ You can fix this: [Textmate How To](http://manual.macromates.com/en/working_with
 
 If you are familar with [Mock Builder v2](https://github.com/wvuweb/mock_builder "Mock Builder v2") the Hammer  `mock_data.yml` file will look familiar if not identical to you right off the bat, However there are some differences you should be aware of.  
 
-[Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/3.-Mock-Data-FTW#basic-example-of-a-mock_datayml-file)
+[Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file)
 
 ####Fundamental differences
 
@@ -64,7 +64,7 @@ This include the following attributes:
 
 `id:, name:, slug:, meta_description:, title:, alternate_name:, depth:`
 
-See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/3.-Mock-Data-FTW#basic-example-of-a-mock_datayml-file)
+See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file)
 
 ***if_page_depth_eq*** & ***if_page_depth_gt*** keys refer to their counterpart tags:
 
@@ -73,13 +73,13 @@ and
 `<r:if_page_depth_eq page_depth="1">`
 often times used to generate different menus based on the user navigating child and parent pages within a site.  These keys will allow you to manipulate Hammers rendering of the current template view as if the user was ascending or descending pages.
 
-See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/3.-Mock-Data-FTW#basic-example-of-a-mock_datayml-file)
+See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file)
 
 ####blog
 
 **Note:** The `blog:` keys are still a work in progress. Here there be dragons.
 
-With that said the [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/3.-Mock-Data-FTW#basic-example-of-a-mock_datayml-file) file will give you and example of how to set up basic articles for you to mock up in your theme. 
+With that said the [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file) file will give you and example of how to set up basic articles for you to mock up in your theme. 
 
 Any further advanced usage of blog tags with hammer at this point may result in less then desirable results. 
 
@@ -95,7 +95,7 @@ Blog Tags included in this are as follows:
 ####get_page
 
 The `get_page:` key allow you to pull content from a specific page.  
-For more information see the [`get_page` tag example](https://github.com/wvuweb/hammer/wiki/Mock-Data#advanced-get_page-key-example) below.
+For more information see the [`get_page` tag example](https://github.com/wvuweb/hammer/wiki/Mock-Data#get_page-tag-example) below.
 
 ##Embeddable Code
 
