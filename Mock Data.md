@@ -28,7 +28,6 @@ In this use case layouts/masthead--v1 partial exists in the Theme "Code"  The th
 shared_themes:
   layouts__masthead--v1: "code"
 ```
-  
 
 ***editable_region*** key refers to the *editable_region* radius tag:
 
@@ -53,6 +52,8 @@ site_name: "My Awesome Site"
 ***page*** key refers to the current page being viewed in hammer.  The keys under *page* mimic the basic radius tag accessible attributes of a cleanslate page:
 
 `id:, name:, slug:, meta_description:, title:, alternate_name:, depth:`
+
+See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/3.-Mock-Data-FTW#basic-example-of-a-mock_datayml-file)
 
 ***if_page_depth_eq*** & ***if_page_depth_gt*** keys refer to their counterpart tags:
 
