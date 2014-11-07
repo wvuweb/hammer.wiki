@@ -303,7 +303,7 @@ get_page:
   1234: "Some content"
 ```
 
-You can also use the 'pipe' and pass html and Faker objects for much more complex blocks.  The id attribute allows you to have several blocks of `get_page` content:
+You can also use the 'pipe' and pass html and [Faker](https://github.com/wvuweb/hammer/wiki/Mock-Data#faker) objects for much more complex blocks.  The id attribute allows you to have several blocks of `get_page` content:
 
 ```
 get_page:
