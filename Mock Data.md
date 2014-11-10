@@ -165,7 +165,11 @@ ancestor_menu: |
 
 ###Faker
 
-**Faker example that would auto generate paragraphs, names, titles, etc...**
+[Faker](https://github.com/stympy/faker) is a library for generating fake data such as names, addresses, and phone numbers.
+
+For more information: [https://github.com/stympy/faker](https://github.com/stympy/faker)
+
+**Faker usage example auto generating paragraphs, names, titles, etc...**
 
 ```yaml
 editable_region:
