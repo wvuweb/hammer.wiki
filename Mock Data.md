@@ -102,6 +102,11 @@ Often times these tags are used to generate different menus based on the user na
 
 See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file)
 
+####get_page
+
+The `get_page:` key allow you to pull content from a specific page.  
+For more information see the [`get_page` tag example](https://github.com/wvuweb/hammer/wiki/Mock-Data#advanced-get_page-key-example) below.
+
 ####blog
 
 **Note:** The `blog:` keys are still a work in progress. Here there be dragons.
@@ -117,12 +122,6 @@ Blog Tags included in this are as follows:
 * `<r:if_articles/>`
 * `<r:select_html/>` 
 * `<r:pagination/>`.
-
-
-####get_page
-
-The `get_page:` key allow you to pull content from a specific page.  
-For more information see the [`get_page` tag example](https://github.com/wvuweb/hammer/wiki/Mock-Data#advanced-get_page-key-example) below.
 
 ##Embeddable Code
 
