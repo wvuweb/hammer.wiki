@@ -19,17 +19,19 @@ Hammer allows [embeddable Ruby code](https://github.com/wvuweb/hammer/wiki/Mock-
 
 ####shared_themes
 
-The `shared_themes:` key belongs to the `<r:partial />` radius tag:
+The `shared_themes:` key belongs to the `<r:partial />` radius tag.
 
-`<r:partial name="layouts/masthead--v1" theme="code" />`
+```
+<r:partial name="layouts/masthead--v1" theme="code" />
+```
 
-In the above use case `layouts/masthead--v1` partial exists in the Theme `code`  It is **important** to note that the theme name must match the directory in which the theme is located on your local disk.  (ie.  ~/Sites/cleanslate_themes/code)
-
-`mock_data.yml` example:
 ```
 shared_themes:
   layouts__masthead--v1: "code"
 ```
+
+In the example above `layouts/masthead--v1` partial exists in the Theme `code`  It is **important** to note that the theme name must match the directory in which the theme is located on your local disk.  (ie.  ~/Sites/cleanslate_themes/code)
+
 **Note**: `shared_themes` partial keys have a slightly weird syntax in that the `/` between `layouts` and `masthead` path gets converted to a double underscore `__`.  
 
 ####editable_region
