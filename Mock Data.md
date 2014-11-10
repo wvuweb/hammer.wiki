@@ -75,8 +75,6 @@ You also have date functions available in `updated_at:, created_at:, published_a
 <p class="published-last">Last published on <r:date_format format="%B %-d, %Y %r" value="{page:published_at}" /></p>
 ```
 
-The `date_format` tag uses ruby `strftime` function to convert a string into a formatted time.  With the help of the [Chronic](https://github.com/mojombo/chronic) gem you are able to shorthand this in your `mock_data.yml` file.  You can use terms like: `yesterday`, `tuesday`, `one week ago`, `sat 7 in the evening` and `last winter`.  See more shorthand at [Chronic's Github page.](https://github.com/mojombo/chronic)
-
 ```
 page:
   name: "<%= Faker::Company.catch_phrase %>"
@@ -84,6 +82,8 @@ page:
   updated_at: today
   published_at: now
 ```
+
+The `date_format` tag uses ruby `strftime` function to convert a string into a formatted time.  With the help of the [Chronic](https://github.com/mojombo/chronic) gem you are able to shorthand this in your `mock_data.yml` file.  You can use terms like: `yesterday`, `tuesday`, `one week ago`, `sat 7 in the evening` and `last winter`.  See more shorthand at [Chronic's Github page.](https://github.com/mojombo/chronic)
 
 ####if_page_depth_eq & if_page_depth_gt
 
