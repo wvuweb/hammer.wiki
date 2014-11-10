@@ -64,14 +64,36 @@ This include the following attributes:
 
 `id:, name:, slug:, meta_description:, title:, alternate_name:, depth:`
 
-See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file)
 
-***if_page_depth_eq*** & ***if_page_depth_gt*** keys refer to their counterpart tags:
+###Date Format 
+You also have date functions available in `updated_at:, created_at:, published_at`
 
-`<r:if_page_depth_gt page_depth="1">`
-and
-`<r:if_page_depth_eq page_depth="1">`
-often times used to generate different menus based on the user navigating child and parent pages within a site.  These keys will allow you to manipulate Hammers rendering of the current template view as if the user was ascending or descending pages.
+```
+<p class="created-on">Created on <r:date_format format="%B %-d, %Y" value="{page:created_at}" /></p>
+<p class="updated-last">Last updated on <r:date_format format="%B %-d, %Y" value="{page:updated_at}" /></p>
+<p class="published-last">Last published on <r:date_format format="%B %-d, %Y %r" value="{page:published_at}" /></p>
+```
+
+The `date_format` tag uses ruby `strftime` function to convert a string into a formatted time.  With the help of the [Chronic](https://github.com/mojombo/chronic) gem you are able to shorthand this in your `mock_data.yml` file.  You can use terms like: `yesterday`, `tuesday`, `one week ago`, `sat 7 in the evening` and `last winter`.  See more shorthand at [Chronic's Github page.](https://github.com/mojombo/chronic)
+
+```
+page:
+  name: "<%= Faker::Company.catch_phrase %>"
+  created_at: two weeks ago
+  updated_at: today
+  published_at: now
+```
+
+###if_page_depth_eq & if_page_depth_gt
+
+The `if_page_depth` and `if_page_depth_gt` keys refer to the **current_page's*** depth in the hierarchy of your site.
+
+```
+<r:if_page_depth_gt page_depth="1">
+<r:if_page_depth_eq page_depth="1">
+```
+
+Often times these tags are used to generate different menus based on the user navigating child and parent pages within a site.  These keys will allow you to manipulate Hammer's rendering of the current template view as if the user was ascending or descending pages.
 
 See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file)
 
