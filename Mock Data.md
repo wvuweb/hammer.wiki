@@ -91,7 +91,11 @@ The `if_page_depth` and `if_page_depth_gt` keys refer to the **current_page's***
 
 ```
 <r:if_page_depth_gt page_depth="1">
+  <p>Only show this if page depth is greater then 1</p>
+</r:if_page_depth_gt>
 <r:if_page_depth_eq page_depth="1">
+  <p>Only show this if page depth is equal to 1</p>
+</r:if_page_depth_eq>
 ```
 
 Often times these tags are used to generate different menus based on the user navigating child and parent pages within a site.  These keys will allow you to manipulate Hammer's rendering of the current template view as if the user was ascending or descending pages.
