@@ -48,9 +48,12 @@ editable_region:
 The content block of the `main` region can take the pipe parameter as well for using html output.
 
 ####site_name####
-The `site_name:` key refers to the site name of the theme (ie. Diversity, ITS, English) and maps to the `<r:site_name />` radius tag.
+The `site_name:` key refers to the site name of the theme (ie. Diversity, ITS, English).
 
-`mock_data.yml` example:
+```
+<r:site_name />
+```
+
 ```
 site_name: "My Awesome Site"
 ```
