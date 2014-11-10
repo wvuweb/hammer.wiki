@@ -65,7 +65,7 @@ This include the following attributes:
 `id:, name:, slug:, meta_description:, title:, alternate_name:, depth:`
 
 
-###Date Format 
+###date_format 
 You also have date functions available in `updated_at:, created_at:, published_at`
 
 ```
