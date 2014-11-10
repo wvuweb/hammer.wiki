@@ -1,5 +1,7 @@
 ##Get Grunting with Grunt
 
+This example is limited.  If you prefer grunt, and want to extend this documentation let us know.
+
 1. Install [NodeJS](http://nodejs.org)
 2. Then initialize `package.json` in your themes root with the following command:
 
