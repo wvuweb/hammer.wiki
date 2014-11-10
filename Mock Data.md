@@ -34,18 +34,27 @@ shared_themes:
 
 ####editable_region
 
-The `editable_region:` key belongs to the `<r:editable_region />` radius tag:
+The `editable_region:` key belongs to the `<r:editable_region />` radius tag.
 
-`<r:editable_region name="division-summary__header">`
+```
+<r:editable_region name="division-summary__header">
+```
 
-In this use case the name of the editable region must exist under a editable_region parent key.  Unlike mock_builder hammer uses these parent keys to enable more flexibility in keys names for future radius tags that may later exist.
-
-`mock_data.yml` example:
 ```
 editable_region:
   main: "Lorem ipsum dolor sit amet"
 ```
+
+In this use case the name of the editable region must exist under a editable_region parent key.  Unlike mock_builder hammer uses these parent keys to enable more flexibility in keys names for future radius tags that may later exist.
+
 The content block of the `main` region can take the pipe parameter as well for using html output.
+
+```
+editable_region:
+  main: |
+   <p>Lorem ipsum dolor sit amet</p>
+   <h2>Any HTML</2>
+```
 
 ####site_name####
 The `site_name:` key refers to the site name of the theme (ie. Diversity, ITS, English).
