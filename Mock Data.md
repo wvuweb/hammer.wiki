@@ -9,13 +9,13 @@ You can fix this: [Textmate How To](http://manual.macromates.com/en/working_with
 
 If you are familar with [Mock Builder v2](https://github.com/wvuweb/mock_builder "Mock Builder v2") the Hammer  `mock_data.yml` file will look familiar if not identical to you right off the bat, However there are some differences you should be aware of.  
 
-[Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file)
-
 ##Fundamental differences
 
 Hammer allows [embeddable Ruby code](https://github.com/wvuweb/hammer/wiki/Mock-Data#embeddable-code) as well as support for Faker objects, there are also several new keys that are important to getting your theme to populate the correct data.
 
 Hammer also has a variety of new keys for use in the `mock_data.yml` file.
+
+[Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file)
 
 ###New `mock_data.yml` keys:
 
