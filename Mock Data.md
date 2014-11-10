@@ -5,7 +5,7 @@ Mock data makes your life easier.
 
 You can fix this: [Textmate How To](http://manual.macromates.com/en/working_with_text#using_spaces_instead_of_tabs),  [Sublime How To](https://www.sublimetext.com/docs/2/indentation.html), Have a different text editor? [Add your How To in the issues section](https://github.com/wvuweb/hammer/issues). 
 
-####So you've used mock_builder before?  Awesome, if not no worries...
+#####So you've used mock_builder before?  Awesome, if not no worries...
 
 If you are familar with [Mock Builder v2](https://github.com/wvuweb/mock_builder "Mock Builder v2") the Hammer  `mock_data.yml` file will look familiar if not identical to you right off the bat, However there are some differences you should be aware of.  
 
