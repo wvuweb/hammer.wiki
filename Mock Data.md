@@ -64,6 +64,7 @@ This include the following attributes:
 
 `id:, name:, slug:, meta_description:, title:, alternate_name:, depth:`
 
+See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file)
 
 ####date_format 
 You also have date functions available in `updated_at:, created_at:, published_at`
