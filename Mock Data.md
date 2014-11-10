@@ -207,6 +207,9 @@ page:
   title: "This is the best Test page ever!"
   alternate_name: "Some other name"
   depth: 1
+  updated_at: today
+  created_at: two weeks ago
+  published_at: now
   content:
     shared_content: |
       <p><%= Faker::Lorem.paragraph(2) %></p>
