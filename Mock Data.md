@@ -98,6 +98,12 @@ The `if_page_depth` and `if_page_depth_gt` keys refer to the **current_page's***
 </r:if_page_depth_eq>
 ```
 
+```
+page:
+  name: "<%= Faker::Company.catch_phrase %>"
+  depth: 1
+```
+
 Often times these tags are used to generate different menus based on the user navigating child and parent pages within a site.  These keys will allow you to manipulate Hammer's rendering of the current template view as if the user was ascending or descending pages.
 
 See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file)
