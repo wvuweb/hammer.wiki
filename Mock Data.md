@@ -52,8 +52,8 @@ The content block of the `main` region can take the pipe parameter as well for u
 ```
 editable_region:
   main: |
-   <p>Lorem ipsum dolor sit amet</p>
    <h2>Any HTML</2>
+   <p>Lorem ipsum dolor sit amet</p>
 ```
 
 ####site_name####
