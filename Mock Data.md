@@ -58,7 +58,7 @@ site_name: "My Awesome Site"
 ####page
 The `page:` key refers to the **current page** being viewed in hammer.  
 
-The keys under `page:` mimic the basic radius tag attributes of a cleanslate page.  
+The keys under `page:` mimic the basic radius tag attributes of a [CleanSlate](http://cleanslatecms.wvu.edu) page.  
 
 This include the following attributes:
 
