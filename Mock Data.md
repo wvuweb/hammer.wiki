@@ -85,7 +85,7 @@ page:
   published_at: now
 ```
 
-###if_page_depth_eq & if_page_depth_gt
+####if_page_depth_eq & if_page_depth_gt
 
 The `if_page_depth` and `if_page_depth_gt` keys refer to the **current_page's*** depth in the hierarchy of your site.
 
