@@ -90,3 +90,18 @@ This install assumes no other version of ruby installed on your system.
     `hammer.bat`
 
     You may get a prompt to allow access for ruby.  Please allow it.
+
+
+
+## Version 2 install.
+
+Work in progress
+
+* Use Powershell
+* User Chocolatey package manager http://chocolatey.org/
+
+* Install git with choco install
+* Install ruby 1.9.3 with choco install
+* Install ruby-dev-kit with choco install
+* Install ansicon with choco install
+* Allow alias of hammer command in powershell.
