@@ -93,9 +93,9 @@ This install assumes no other version of ruby installed on your system.
 
 
 
-## Version 2 install.
+## Installation version 2.
 
-Work in progress
+***Work in progress***
 
 * Use Powershell
 * User Chocolatey package manager http://chocolatey.org/
