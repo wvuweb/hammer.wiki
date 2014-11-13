@@ -98,8 +98,7 @@ This install assumes no other version of ruby installed on your system.
 ***Work in progress***
 
 * Use Powershell
-* User Chocolatey package manager http://chocolatey.org/
-
+* Use [Chocolatey](http://chocolatey.org/) package manager 
 * Install git with choco install
 * Install ruby 1.9.3 with choco install
 * Install ruby-dev-kit with choco install
