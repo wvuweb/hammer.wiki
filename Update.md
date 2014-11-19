@@ -8,7 +8,8 @@ If you want the new hotness follow the instructions below.
 If you've recently upgraded to Yosemite, and are running into problems, there are some known issues.  
 
 * Make sure all OSX updates have been applied, as well as Xcode updates.
-* Reinstall the RVM ruby 1.9.3 `rvm uninstall ruby-1.9.3-p484`
+* Uninstall the RVM ruby 1.9.3 and gemset `rvm uninstall gemset hammer && rvm uninstall ruby-1.9.3-p484`
+* Reinstall ruby 1.9.3 `rvm install ruby-1.9.3-p484`
   * This may have it's own issues such as needing the flag `--with-gcc=clang` on the install command.
   * If you use [Homebrew](http://brew.sh/) you may have to run `brew doctor` and `brew update`. - *Do this at your own risk.*
 
