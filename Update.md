@@ -12,6 +12,7 @@ If you've recently upgraded to Yosemite, and are running into problems, there ar
 * Reinstall ruby 1.9.3 `rvm install ruby-1.9.3-p484`
   * This may have it's own issues such as needing the flag `--with-gcc=clang` on the install command to get by the compile stage of json-1.8.1.
   * If you use [Homebrew](http://brew.sh/) you may have to run `brew doctor` and `brew update`. - *Do this at your own risk.*
+* Run `bundle install` from the hammer install directory.
 
 **Otherwise**
 
