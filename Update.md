@@ -14,6 +14,8 @@ Kill your hammer process if currently running: `control + C`
 
 Then make sure an open Xcode and [agree to their license agreement](https://qiita-image-store.s3.amazonaws.com/0/11852/e41d9f04-1bcc-46f6-878c-78016a24f601.png) if it pops up. Then re-run the command above.
 
+![agree to their license agreement](https://qiita-image-store.s3.amazonaws.com/0/11852/e41d9f04-1bcc-46f6-878c-78016a24f601.png)
+
 ##Windows
 
 ![windows update view](http://i.imgur.com/rR0XaLZ.png)
