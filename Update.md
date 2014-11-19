@@ -4,14 +4,15 @@ If you want the new hotness follow the instructions below.
 
 ##Mac OSX 
 
-*Note* If you've upgraded to Yosemite, there are some known issues.  
+**Note** 
+If you've recently upgraded to Yosemite, and are running into problems, there are some known issues.  
 
-* Make sure all OSX updates have been applied, as Xcode updates.
+* Make sure all OSX updates have been applied, as well as Xcode updates.
 * Reinstall the RVM ruby 1.9.3 `rvm uninstall ruby-1.9.3-p484`
   * This may have it's own issues such as needing the flag `--with-gcc=clang` on the install command.
-  * If you use [Homebrew](http://brew.sh/) you may have to run `brew doctor` and `brew update`. - Do this at your own risk.
+  * If you use [Homebrew](http://brew.sh/) you may have to run `brew doctor` and `brew update`. - *Do this at your own risk.*
 
-
+**Otherwise**
 
 ![mac osx update view](http://i.imgur.com/fwqG6q8.png)
 
@@ -19,7 +20,7 @@ Kill your hammer process if currently running: `control + C`
 
 `cd ~/Sites/hammer && git pull && bundle install && hammer`
 
-**NOTE:** If you run into any errors, make sure to upgrade Xcode and all available OSX updates. 
+**NOTE:** If you run into any other problems or errors, make sure to upgrade Xcode and all available OSX updates. 
 
 Then make sure an open Xcode and [agree to their license agreement](https://qiita-image-store.s3.amazonaws.com/0/11852/e41d9f04-1bcc-46f6-878c-78016a24f601.png) if it pops up. Then re-run the command above.
 
