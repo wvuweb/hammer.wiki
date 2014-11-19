@@ -8,7 +8,7 @@ If you want the new hotness follow the instructions below.
 
 Kill your hammer process if currently running: `control + C`
 
-#### Update XCode or any other avaialble OSX based update first.
+##### Update XCode or any other avaialble OSX based update first.
 
 `cd ~/Sites/hammer && git pull && bundle install && hammer`
 
