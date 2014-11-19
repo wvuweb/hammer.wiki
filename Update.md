@@ -5,6 +5,7 @@ If you want the new hotness follow the instructions below.
 ##Mac OSX 
 
 **Note** 
+
 If you've recently upgraded to Yosemite, and are running into problems, there are some known issues.  
 
 * Make sure all OSX updates have been applied, as well as Xcode updates.
