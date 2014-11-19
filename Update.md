@@ -4,6 +4,15 @@ If you want the new hotness follow the instructions below.
 
 ##Mac OSX 
 
+*Note* If you've upgraded to Yosemite, there are some known issues.  
+
+* Make sure all OSX updates have been applied, as Xcode updates.
+* Reinstall the RVM ruby 1.9.3 `rvm uninstall ruby-1.9.3-p484`
+  * This may have it's own issues such as needing the flag `--with-gcc=clang` on the install command.
+  * If you use [Homebrew](http://brew.sh/) you may have to run `brew doctor` and `brew update`. - Do this at your own risk.
+
+
+
 ![mac osx update view](http://i.imgur.com/fwqG6q8.png)
 
 Kill your hammer process if currently running: `control + C`
