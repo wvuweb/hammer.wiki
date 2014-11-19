@@ -20,7 +20,7 @@ If you've recently upgraded to Yosemite, and are running into problems, there ar
 
 Kill your hammer process if currently running: `control + C`
 
-`cd ~/Sites/hammer && git pull && bundle install && hammer`
+Run `cd ~/Sites/hammer && git pull && bundle install && hammer`
 
 **NOTE:** If you run into any other problems or errors, make sure to upgrade Xcode and all available OSX updates. 
 
