@@ -4,6 +4,10 @@
     *  `cd ~/Sites/ && mkdir cleanslate_themes`
         * To use Hammer, **all the themes you want to test locally must reside in the `cleanslate_themes` folder**.
         * If you have miscellaneous CleanSlate themes in your `~/Sites/` directory, it would be best to re-`git clone` those themes into the `cleanslate_themes` folder.
+1. Make sure you have Xcode and Command Line Tools Installed
+    * [Download Xcode from the OSX App Store](https://developer.apple.com/xcode/downloads/)
+    * If Xcode is already installed, be sure to open the app and agree to it's Terms & Conditions (this is required or you'll get an error in Terminal)
+    * Go to Xcode > Preferences > Downloads and install "Command Line Tools". If you don't see it in the list, it should already be installed. 
 1. Install RVM: [Ruby Version Manager](http://rvm.io/ "Ruby Version Manager") via Terminal
     * **Note:** If you already have RVM installed due to a previous installation of [Mock Builder v2](https://github.com/wvuweb/mock_builder "Mock Builder"), skip to the next step.
     * `\curl -sSL https://get.rvm.io | bash -s stable`
