@@ -41,8 +41,7 @@
     * `git clone https://stash.development.wvu.edu/scm/cst/cleanslate-toolkit.git`
     * If you already have a CleanSlate theme in [Stash](https://stash.development.wvu.edu/projects/CST), go ahead and clone it too.
 1. Refresh `http://localhost:2000` in your browser. You'll see your themes. Navigate to a page template to view it locally in your browser.
-    * You'll notice the WVU masthead and shared footer are missing. A `mock_data.yml` file will fix this.
-1. Congrats, you're up and running! You'll definitely want a `mock_data.yml` file. Keep reading to see how to get that set up.
+1. Congrats, you're up and running!
 
 #### bash config
 
