@@ -26,6 +26,8 @@
 1. Install [Bundler](http://bundler.io/) if you don't already have it:
     * `gem install bundler`
         * If you get a "Permission denied" error of some sort, run `sudo gem install bundler` and enter your computer's password when prompted.
+1. Once bundler has been installed, switch to Ruby v1.9.3 by typing the following in Terminal:
+    * `rvm use ruby-1.9.3-p484`
 1. Then run 
     * `bundle install`
 1. Next create a alias in your profile:
