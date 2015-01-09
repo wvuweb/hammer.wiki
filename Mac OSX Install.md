@@ -1,5 +1,9 @@
 ###Mac OSX Installation
 
+**Prefer a video tutorial?** Yeah, we got that. [Watch "Installing Hammer for CleanSlate Theme Development" on YouTube](https://www.youtube.com/watch?v=uVla-oQ_DLs).
+
+---
+
 1. If you don't already have one, go to `~/Sites/` and make a folder called `cleanslate_themes`. You can do this via OSX Finder or via the following command in Terminal:
     *  `cd ~/Sites/ && mkdir cleanslate_themes`
         * To use Hammer, **all the themes you want to test locally must reside in the `cleanslate_themes` folder**.
