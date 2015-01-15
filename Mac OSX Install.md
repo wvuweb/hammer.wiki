@@ -17,7 +17,7 @@
 1. Make sure you have Xcode and Command Line Tools Installed
     * [Download Xcode from the OSX App Store](https://developer.apple.com/xcode/downloads/)
     * If Xcode is already installed, be sure to open the app and agree to it's Terms & Conditions (this is required or you'll get an error in Terminal)
-    * Go to Xcode > Preferences > Downloads and install "Command Line Tools". If you don't see it in the list, it should already be installed, otherwise open terminal and run `xcode-select --install` to install Command line tools
+    * Go to Xcode > Preferences > Downloads and install "Command Line Tools". If you don't see it in the list, it might already be installed, otherwise open terminal and run `xcode-select --install` to install Command line tools
 1. Install RVM: [Ruby Version Manager](http://rvm.io/ "Ruby Version Manager") via Terminal
     * **Note:** If you already have RVM installed due to a previous installation of [Mock Builder v2](https://github.com/wvuweb/mock_builder "Mock Builder"), skip to the next step.
     * `\curl -sSL https://get.rvm.io | bash -s stable`
