@@ -42,8 +42,8 @@
     * `bundle install`
 1. Next create a alias in your profile:
     * Use the following commands in Terminal to open .bash_profile `cd ~ && open -a TextEdit .bash_profile` or .profile `cd ~ && open -a TextEdit .profile` files (depending on which one you use). 
-        * If you don't know which file you use, copy and paste the alias listed in the [bash config section](https://github.com/wvuweb/hammer/blob/master/README.md#bash-config) into **both** files (.bash_profile and .profile).
-    * Copy and paste the alias listed in the [bash config section](https://github.com/wvuweb/hammer/blob/master/README.md#bash-config) into one or both of those files.
+        * If you don't know which file you use, copy and paste the alias listed in the [bash config section](https://github.com/wvuweb/hammer/wiki/Mac-OSX-Install#bash-config) into **both** files (.bash_profile and .profile).
+    * Copy and paste the alias listed in the [bash config section](https://github.com/wvuweb/hammer/wiki/Mac-OSX-Install#bash-config) into one or both of those files.
     * Save and quit TextEdit.
 1. Completely quit Terminal. Then reopen Terminal and type `hammer`.
 1. Visit `http://localhost:2000` in your browser. This will show you the root of Hammer.
