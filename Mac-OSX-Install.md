@@ -1,5 +1,10 @@
 ###Mac OSX Installation####
 
+####THIS DOCUMENT HAS BEEN DEPRECIATED####
+#####Please use [Hammer-VM](https://github.com/wvuweb/hammer-vm)#####
+
+---
+
 **Prefer a video tutorial?** Yeah, we got that.
 
 [![Hammer Install Video](http://img.youtube.com/vi/uVla-oQ_DLs/1.jpg)](http://www.youtube.com/watch?v=uVla-oQ_DLs)
