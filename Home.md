@@ -13,9 +13,11 @@
 
 To get your grove on with Hammer, you'll obviously want to install it first. Oh you've already done that great, if not here are the links again.
 
-[Install Hammer on Mac OSX](https://github.com/wvuweb/hammer/wiki/Mac-OSX-Install)
+[Install Hammer Virtual Machine](https://github.wvu.edu/hammer-vm)
 
-[Install Hammer on Windows](https://github.com/wvuweb/hammer/wiki/Windows-Install)
+~~[Install Hammer on Mac OSX](https://github.com/wvuweb/hammer/wiki/Mac-OSX-Install)~~ **DEPRECIATED**
+
+~~[Install Hammer on Windows](https://github.com/wvuweb/hammer/wiki/Windows-Install)~~ **DEPRECIATED**
 
 [Update Hammer](https://github.com/wvuweb/hammer/wiki/Update)
 
