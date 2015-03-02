@@ -1,5 +1,10 @@
 # Update yo stuff!
 
+####THIS DOCUMENT HAS BEEN DEPRECIATED####
+#####Please use [Hammer-VM](https://github.com/wvuweb/hammer-vm)#####
+
+---
+
 If you want the new hotness follow the instructions below.
 
 ##Mac OSX 
