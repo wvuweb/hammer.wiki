@@ -21,7 +21,7 @@ To get your grove on with Hammer, you'll obviously want to install it first. Oh 
 
 ~~[Update Hammer](https://github.com/wvuweb/hammer/wiki/Update)~~ **DEPRECIATED** 
 
-See [Hammer Virtual Machine](https://github.wvu.edu/hammer-vm) documentation for update instructions.
+See [Hammer Virtual Machine](https://github.com/wvuweb/hammer-vm) documentation for update instructions.
 
 ### Mock Data
 
