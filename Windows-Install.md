@@ -1,4 +1,9 @@
 ###Windows Installation
+
+####THIS DOCUMENT HAS BEEN DEPRECIATED####
+#####Please use [Hammer-VM](https://github.com/wvuweb/hammer-vm)#####
+
+---
 ***WARNING THIS IS SUPER ALPHA PROCEED WITH CAUTION***
 
 This install assumes no other version of ruby installed on your system.
