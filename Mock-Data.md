@@ -32,7 +32,8 @@ shared_themes:
   layouts__masthead--v1: "code"
 ```
 
-In the example above `layouts/masthead--v1` partial exists in the Theme `code`  It is **important** to note that the theme name must match the directory in which the theme is located on your local disk.  (ie.  ~/Sites/cleanslate_themes/code)
+In the example above `layouts/masthead--v1` partial exists in the Theme `code`  It is **important** to note that the theme name must match the directory in which the theme is located on your local disk.  (ie.  ~/Sites/cleanslate_themes/code)  However the theme name that is referenced in the `<r:partial theme="code" />` tag matches what the theme is named in CleanSlate.  Hammer does not reference this, only what is in the `mock_data.yml` file, these two references can be different.
+
 
 **Note**: `shared_themes` partial keys have a slightly weird syntax in that the `/` between `layouts` and `masthead` path gets converted to a double underscore `__`.  
 
