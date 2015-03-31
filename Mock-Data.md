@@ -24,18 +24,18 @@ Hammer also has a variety of new keys for use in the `mock_data.yml` file.
 The `shared_themes:` key belongs to the `<r:partial />` radius tag.
 
 ```
-<r:partial name="layouts/masthead--v1" theme="code" />
+<r:partial name="layouts/masthead--v1" theme="Code" />
 ```
 
 ```
 shared_themes:
-  layouts__masthead--v1: "code"
+  "Code":
+    "layouts/masthead--v1": "code"
 ```
 
-In the example above `layouts/masthead--v1` partial exists in the Theme `code`  It is **important** to note that the theme name must match the directory in which the theme is located on your local disk.  (ie.  ~/Sites/cleanslate_themes/code)  However the theme name that is referenced in the `<r:partial theme="code" />` tag matches what the theme is named in CleanSlate.  Hammer does not reference this, only what is in the `mock_data.yml` file, these two references can be different.
+In the example above the first thing to notice is the "Code" key under `shared_themes`.  This key separates out all the theme paths by the "name" of the Theme as CleanSlate has them stored.  This key should be the same as the `theme="Code"` attribute of the `<r:partial>` tag.
 
-
-**Note**: `shared_themes` partial keys have a slightly weird syntax in that the `/` between `layouts` and `masthead` path gets converted to a double underscore `__`.  
+The paritial path `layouts/masthead--v1` key should be the same value as the `name="layouts/masthead--v1"` attribute of the `<r:partial>` tag.  It must also have a value to which the theme `code` folder is checked out on your computer. (ie.  ~/Sites/cleanslate_themes/code). 
 
 ####editable_region
 
@@ -205,6 +205,9 @@ The configuration below is the setup for browsersync.  Browsersync expects injec
 
 **Note:** The code below contains a version identifier for browsersyncs javascript.  This was copied at the time of the writing but may not be the version you ultimately install.  You will need modify this code based on the versioning of browsersync you install.
 
+**BELOW CODE IS OUT OF DATE, ONLY USE FOR OLDER VERSIONS OF BROWSER-SYNC**
+Newer versions of browser-sync now use a built in proxy server and do not need script tag injection.
+
 ```yaml
 browsersync: true
 browsersync-data: |
@@ -233,11 +236,12 @@ browsersync-data: |
 ```yaml
 
 shared_themes:
-  layouts__masthead--v1: "code"
-  layouts__footer__contact--v1: "code"
-  layouts__footer__credits--v1: "code"
-  layouts__footer__icons--v1: "code"
-  layouts__browser-update-org--v1: "code"
+  "Code":
+    "layouts/masthead--v1": "code"
+    "layouts/footer__contact--v1": "code"
+    "layouts/footer__credits--v1": "code"
+    "layouts/footer__icons--v1": "code"
+    "layouts/browser-update-org--v1": "code"
 
 editable_region:
   main: This is content for the main editable region. Change what it says in the mock_data.yml file.
