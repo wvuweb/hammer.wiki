@@ -231,7 +231,7 @@ browsersync-data: |
 ```
 
 
-##Basic Example of a `mock_data.yml` file
+##Example of a `mock_data.yml` file
 
 **Example:** Mock data file for cleanslate/hammer
 
@@ -244,6 +244,9 @@ shared_themes:
     "layouts/footer__credits--v1": "code"
     "layouts/footer__icons--v1": "code"
     "layouts/browser-update-org--v1": "code"
+  "Some Other Theme":
+    "some/other/path/template": "theme-folder-name"
+    "another/path/template": "theme-folder-name"
 
 editable_region:
   main: This is content for the main editable region. Change what it says in the mock_data.yml file.
