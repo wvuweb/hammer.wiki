@@ -15,7 +15,7 @@ Hammer allows [embeddable Ruby code](https://github.com/wvuweb/hammer/wiki/Mock-
 
 Hammer also has a variety of new keys for use in the `mock_data.yml` file.
 
-[Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file)
+[Example of Hammer Mock Data File](#example-of-a-mock_datayml-file)
 
 ###New `mock_data.yml` keys:
 
@@ -37,7 +37,7 @@ In the example above the first thing to notice is the "Code" key under `shared_t
 
 The paritial path `layouts/masthead--v1` key should be the same value as the `name="layouts/masthead--v1"` attribute of the `<r:partial>` tag.  It must also have a value to which the theme `code` folder is checked out on your computer. (ie.  ~/Sites/cleanslate_themes/code). 
 
-For a more detailed example see: [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file)
+For a more detailed example see: [Example of Hammer Mock Data File](#example-of-a-mock_datayml-file)
 
 ####editable_region
 
