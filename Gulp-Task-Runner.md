@@ -14,7 +14,7 @@
 
 1. Install [Node](http://nodejs.org)
 2. Follow the [Getting Started Guide](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md#getting-started "Getting Started Guide") over at [Gulp's](https://github.com/gulpjs/gulp "Gulp") Github page
-3. Create a gulpfile in your theme with one of the examples below:
+3. Create a `gulpfile.js` in your theme with one of the examples below:
 4. Win
 
 ####Gulpfile example 1:
