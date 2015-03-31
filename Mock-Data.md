@@ -19,15 +19,27 @@ Hammer also has a variety of new keys for use in the `mock_data.yml` file.
 
 ###New `mock_data.yml` keys:
 
+####edit_mode
+
+The `edit_mode:` key belongs to the `<r:edit_mode_only/>` radius tag.
+
+`edit_mode` value can either be `true` or `false`, defaults to false if key doesn't exist in `mock_data.yml`
+
+```XML
+<r:edit_mode_only>
+  <div>This will only show in cleanslate admin.  Never on the public view</div>
+</r:edit_mode_only>
+```
+
 ####shared_themes
 
 The `shared_themes:` key belongs to the `<r:partial />` radius tag.
 
-```
+```XML
 <r:partial name="layouts/masthead--v1" theme="Code" />
 ```
 
-```
+```YAML
 shared_themes:
   "Code":
     "layouts/masthead--v1": "code"
@@ -43,11 +55,11 @@ For a more detailed example see: [Example of Hammer Mock Data File](#example-of-
 
 The `editable_region:` key belongs to the `<r:editable_region />` radius tag.
 
-```
+```XML
 <r:editable_region name="division-summary__header">
 ```
 
-```
+```YAML
 editable_region:
   main: "Lorem ipsum dolor sit amet"
 ```
@@ -56,7 +68,7 @@ In this use case the name of the editable region must exist under a editable_reg
 
 The content block of the `main` region can take the pipe parameter as well for using html output.
 
-```
+```YAML
 editable_region:
   main: |
    <h2>Any HTML</2>
@@ -66,11 +78,11 @@ editable_region:
 ####site_name####
 The `site_name:` key refers to the site name of the theme (ie. Diversity, ITS, English).
 
-```
+```XML
 <r:site_name />
 ```
 
-```
+```YAML
 site_name: "My Awesome Site"
 ```
 
@@ -88,13 +100,13 @@ See [Example of Hammer Mock Data File](#example-of-a-mock_datayml-file)
 ####date_format 
 You also have date functions available in `updated_at:, created_at:, published_at`
 
-```
+```XML
 <p class="created-on">Created on <r:date_format format="%B %-d, %Y" value="{page:created_at}" /></p>
 <p class="updated-last">Last updated on <r:date_format format="%B %-d, %Y" value="{page:updated_at}" /></p>
 <p class="published-last">Last published on <r:date_format format="%B %-d, %Y %r" value="{page:published_at}" /></p>
 ```
 
-```
+```YAML
 page:
   name: "<%= Faker::Company.catch_phrase %>"
   created_at: two weeks ago
@@ -108,7 +120,7 @@ The `date_format` tag uses ruby `strftime` function to convert a string into a f
 
 The `if_page_depth` and `if_page_depth_gt` keys refer to the **current_page's*** depth in the hierarchy of your site.
 
-```
+```XML
 <r:if_page_depth_gt page_depth="1">
   <p>Only show this if page depth is greater then 1</p>
 </r:if_page_depth_gt>
@@ -117,7 +129,7 @@ The `if_page_depth` and `if_page_depth_gt` keys refer to the **current_page's***
 </r:if_page_depth_eq>
 ```
 
-```
+```YAML
 page:
   name: "<%= Faker::Company.catch_phrase %>"
   depth: 1
@@ -156,7 +168,7 @@ Hammer `mock_data.yml` can also use Ruby code to [manipulate strings](http://www
 
 **Example of embedded ruby code in an ancestor_menu tag**
 
-```yaml
+```YAML
 ancestor_menu: |
   <% pages = %w(Page1 Page2 Page3 Page4 Page5) %>
   <ul>
@@ -351,7 +363,7 @@ blog:
 
 Say you have the following radius tag code:
 
-```
+```XML
 <r:get_page id="1234" >
   <p><r: page_name /></p>
 </r:get_page>
