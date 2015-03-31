@@ -83,7 +83,7 @@ This include the following attributes:
 
 `id:, name:, slug:, meta_description:, title:, alternate_name:, depth:`
 
-See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file)
+See [Example of Hammer Mock Data File](#example-of-a-mock_datayml-file)
 
 ####date_format 
 You also have date functions available in `updated_at:, created_at:, published_at`
@@ -125,7 +125,7 @@ page:
 
 Often times these tags are used to generate different menus based on the user navigating child and parent pages within a site.  These keys will allow you to manipulate Hammer's rendering of the current template view as if the user was ascending or descending pages.
 
-See [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file)
+See [Example of Hammer Mock Data File](#example-of-a-mock_datayml-file)
 
 ####get_page
 
@@ -136,7 +136,7 @@ For more information see the [`get_page` tag example](https://github.com/wvuweb/
 
 **Note:** The `blog:` keys are still a work in progress. Here there be dragons.
 
-With that said the [Example of Hammer Mock Data File](https://github.com/wvuweb/hammer/wiki/Mock-Data#basic-example-of-a-mock_datayml-file) file will give you and example of how to set up basic articles for you to mock up in your theme. 
+With that said the [Example of Hammer Mock Data File](#example-of-a-mock_datayml-file) file will give you and example of how to set up basic articles for you to mock up in your theme. 
 
 Any further advanced usage of blog tags with hammer at this point may result in less then desirable results. 
 
