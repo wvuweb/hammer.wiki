@@ -219,7 +219,8 @@ Please visit [BrowserSync](http://www.browsersync.io/) to get the latest install
 
 Newer versions of [BrowserSync](http://www.browsersync.io/) now use a built in proxy server and do not need script tag injection.  You will not need the `browsersync` or `browsersync-data` keys in your `mock_data.yml` to work with latest versions of [BrowserSync](http://www.browsersync.io/).
 
-** 3/31/2015 - THE CODE BELOW IS OUT OF DATE **
+**3/31/2015 - THE CODE BELOW IS OUT OF DATE**
+
 ONLY USE FOR OLD VERSIONS OF [BrowserSync](http://www.browsersync.io/)
 
 
