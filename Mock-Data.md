@@ -215,12 +215,14 @@ livereload: true
 
 ####Browsersync
 
-The configuration below is the setup for [BrowserSync](http://www.browsersync.io/).  [BrowserSync](http://www.browsersync.io/) expects injected javascript into the html.  This bit of javascript code included in the mock_data.yml file would build a javascript tag that browsersync expects. 
+Please visit [BrowserSync](http://www.browsersync.io/) to get the latest installation instructions. 
 
-**Note:** The code below contains a version identifier for [BrowserSync](http://www.browsersync.io/) javascript.  This was copied at the time of the writing but may not be the version you ultimately install.  You will need modify this code based on the versioning of [BrowserSync](http://www.browsersync.io/) you install.
+Newer versions of [BrowserSync](http://www.browsersync.io/) now use a built in proxy server and do not need script tag injection.  You will not need the `browsersync` or `browsersync-data` keys in your `mock_data.yml` to work with latest versions of [BrowserSync](http://www.browsersync.io/).
 
-** 3/31/2015 - THE CODE BELOW IS OUT OF DATE, ONLY USE FOR OLDER VERSIONS OF [BrowserSync](http://www.browsersync.io/)**
-Newer versions of [BrowserSync](http://www.browsersync.io/) now use a built in proxy server and do not need script tag injection.  You will not need the `browsersync` or `browsersync-data` keys with latest versions of [BrowserSync](http://www.browsersync.io/).
+** 3/31/2015 - THE CODE BELOW IS OUT OF DATE **
+ONLY USE FOR OLD VERSIONS OF [BrowserSync](http://www.browsersync.io/)
+
+
 
 ```yaml
 browsersync: true
