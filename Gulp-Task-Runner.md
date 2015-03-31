@@ -1,6 +1,6 @@
-##Gulp: Whaaat the???
+##Gulp: Automate and enhance your workflow
 
-####What is Gulp?????
+####Taskrunner?  Gulp?  Wha?
 
 [Gulp](https://github.com/gulpjs/gulp "Gulp") is a javascript task runner that will allow you to compile your Sass, concatenate, hint/lint your javascript, and prefix your CSS all on the fly.  While [CleanSlate](http://cleanslate.wvu.edu) will do some of this functionality for you via [the `config.yml` file](https://github.com/wvuweb/cleanslate-toolkit/blob/master/config.yml), Gulp allows you to go above and beyond what CleanSlate will do for you.
 
