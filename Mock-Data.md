@@ -277,9 +277,9 @@ site:
   domain: "domain.wvu.edu"
 
 page:
-  id: 2
-  name: "Test Page 2"
-  slug: "test_page_2"
+  id: 1
+  name: "Test Page 1"
+  slug: "test-page-1"
   meta_description: "Hello World"
   title: "This is the best Test page ever!"
   alternate_name: "Some other name"
@@ -294,6 +294,24 @@ page:
     shared_content_2: |
       <p><%= Faker::Lorem.paragraph(2) %></p>
       <p><%= Faker::Lorem.paragraph(2) %></p>
+
+pages:
+  - id: 2
+    name: "Study of Birds"
+    slug: "study-of-birds"
+    url: "#study-of-birds"
+    meta_description: "<%= Faker::Lorem.paragraph(5) %>"
+    title: "Study of Birds"
+    alternate_name: "Ornithology"
+    depth: 1
+  - id: 3
+    name: "Study of Fish"
+    slug: "study-of-fish"
+    url: "#study-of-fish"
+    meta_description: "<%= Faker::Lorem.paragraph(5) %>"
+    title: "Study of Fish"
+    alternate_name: "Ichthyology"
+    depth: 1
 
 if_page_depth_eq: 1
 if_page_depth_gt: 1
