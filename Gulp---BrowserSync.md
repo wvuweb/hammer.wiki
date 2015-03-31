@@ -41,4 +41,4 @@ Now you will want to want to start Gulp using the `gulp` command which will run 
 
 ### OMG WTF, IT'S NOT WORKING
 
-[BrowserSync](http://www.browsersync.io/docs/gulp/) has been pushing lots and lots of updates.  If for some reason your implementation is not working, please take a look at Gulp integration documentation
+[BrowserSync](http://www.browsersync.io/docs/gulp/) has been pushing lots and lots of updates.  If for some reason your implementation is not working, please take a look at [Gulp integration documentation](http://www.browsersync.io/docs/gulp/).
