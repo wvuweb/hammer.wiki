@@ -287,6 +287,9 @@ page:
   updated_at: today
   created_at: two weeks ago
   published_at: now
+  data:
+    some_key: some_data_value
+    another_key: some_other_value
   content:
     shared_content: |
       <p><%= Faker::Lorem.paragraph(2) %></p>
