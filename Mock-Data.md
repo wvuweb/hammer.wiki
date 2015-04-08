@@ -11,7 +11,7 @@ If you are familar with [Mock Builder](https://github.com/wvuweb/mock_builder "M
 
 1. Hammer allows [embeddable Ruby code](https://github.com/wvuweb/hammer/wiki/Mock-Data#embeddable-code)
 1. Support for [Faker](https://github.com/wvuweb/hammer/wiki/Mock-Data#faker) objects to help prefill content.
-1. Has a variety of [new keys](https://github.com/wvuweb/hammer/wiki/Keys) that were not available in Mock Builder.
+1. Has a variety of [new keys](https://github.com/wvuweb/hammer/wiki/Mock-Data-Keys) that were not available in Mock Builder.
 
 
 
