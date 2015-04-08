@@ -180,7 +180,9 @@ pages:
   - id: 5
 ```
 
-The `pages` key accepts an array of "pages" each seperated by a dash.  Each attribute after the dash can include all the attributes in the page key. `id:, name:, slug:, meta_description:, title:, alternate_name:, depth:, :updated_at, :created_at, :published_at`
+The `pages` key accepts an array of "pages" each separated by a dash.  Each attribute after the dash can include all the attributes in the page key. `id:, name:, slug:, meta_description:, title:, alternate_name:, depth:, :updated_at, :created_at, :published_at`
+
+The `pages` key is useful when you the following radius tags `<r:children:each /> <r:siblings:each /> <r:descendants:each />` if present it will also populate `<r:site_menu /> <r:sub_menu /> <r:ancestor_menu />` unless explicitly overridden.
 
 ##blog
 
