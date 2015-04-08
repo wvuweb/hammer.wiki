@@ -277,6 +277,7 @@ site:
   domain: "domain.wvu.edu"
 
 page:
+  root: true  #accepts true | false
   id: 1
   name: "Test Page 1"
   slug: "test-page-1"
