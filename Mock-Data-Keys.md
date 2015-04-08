@@ -106,6 +106,14 @@ page:
 
 The `date_format` tag uses ruby `strftime` function to convert a string into a formatted time.  With the help of the [Chronic](https://github.com/mojombo/chronic) gem you are able to shorthand this in your `mock_data.yml` file.  You can use terms like: `yesterday`, `tuesday`, `one week ago`, `sat 7 in the evening` and `last winter`.  See more shorthand at [Chronic's Github page.](https://github.com/mojombo/chronic)
 
+####content
+
+TODO: document content
+
+####data
+
+TODO: document data
+
 ####if_page_depth_eq & if_page_depth_gt
 
 The `if_page_depth` and `if_page_depth_gt` keys refer to the **pages** depth in the hierarchy of your site in CleanSlate.  Hammer itself doesn't have a true concept of pages and depth.
