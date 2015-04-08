@@ -11,13 +11,11 @@
 
 ### Installation
 
-To get your grove on with Hammer, you'll obviously want to install it first. Oh you've already done that great, if not here are the links again.
-
-[Install Hammer Virtual Machine](https://github.com/wvuweb/hammer-vm)
+To get your grove on with Hammer, you'll obviously want to install it first. Oh you've already done that great, if not here is the link again: [Install Hammer Virtual Machine](https://github.com/wvuweb/hammer-vm)
 
 ### Mock Data
 
-Hammer is all about mock data.  Mock data allows you to "pre-fill" content that would normally be handled by CleanSlate CMS.  This allows you to quickly iterate on designs and test real content before taking your template live.
+Hammer is all about mock data.  Mock data allows you to "pre-fill" content that would normally be handled by CleanSlate CMS.  This allows you to quickly iterate on designs and test real content scenarios before taking your templates live.
 
 [A deeper dive into Mock Data](https://github.com/wvuweb/hammer/wiki/Mock-Data)
 
