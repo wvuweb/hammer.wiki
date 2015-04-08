@@ -3,13 +3,15 @@ Mock data will make your design work flow easier.
 
 #####So you've used mock_builder before?  Awesome, if not no worries...
 
-If you are familar with [Mock Builder v2](https://github.com/wvuweb/mock_builder "Mock Builder v2") the Hammer  `mock_data.yml` file will look familiar if not identical to you right off the bat, However there are some differences you should be aware of.  
+The `mock_data.yml` file is a YAML file. Don't know what YAML is here is a link that will help explain: [What is a YAML file?](http://learnxinyminutes.com/docs/yaml/).  But the short and sweet is that this file enables you to prefill or dynamically fill various tags and dynamic elements needed to be able to quickly iterate on your themes. 
+
+If you are familar with [Mock Builder](https://github.com/wvuweb/mock_builder "Mock Builder") the Hammer  `mock_data.yml` file will look familiar if not identical to you right off the bat, However there are some differences you should be aware of.  
 
 ##Fundamental differences
 
 1. Hammer allows [embeddable Ruby code](https://github.com/wvuweb/hammer/wiki/Mock-Data#embeddable-code)
 1. Support for [Faker](https://github.com/wvuweb/hammer/wiki/Mock-Data#faker) objects to help prefill content.
-1. Hammer also has a variety of [new keys](https://github.com/wvuweb/hammer/wiki/Mock-Data#new-mock_datayml-keys) for use in the `mock_data.yml` file.
+1. Has a variety of [new keys](https://github.com/wvuweb/hammer/wiki/Mock-Data#new-mock_datayml-keys) that were not available in Mock Builder.
 
 ###New `mock_data.yml` keys:
 
