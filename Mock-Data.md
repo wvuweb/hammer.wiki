@@ -276,8 +276,9 @@ site:
   name: "This is my site name"
   domain: "domain.wvu.edu"
 
+root: true 
+
 page:
-  root: true  #accepts true | false
   id: 1
   name: "Test Page 1"
   slug: "test-page-1"
