@@ -50,8 +50,35 @@ editable_region:
      <div class="title"><%= Faker::Name.title %></div>
      <div class="addr"><%= Faker::Address.street_address %> <%= Faker::Address.city %> <%= Faker::Address.zip %></div>
 ```
+###Advanced functionality
 
-####Advanced Functionality/Preprocessors
+####`mock_data.yml` key overrides.
+
+You can override the global `mock_data.yml` file in two ways.
+
+**Template YML file based override**
+
+* Create a YAML file named with the same filename as your view eg: `frontpage.html` as `frontpage.yml`.  
+* Save the file in the `root` of your theme
+* Any keys in `frontpage.yml` will now load and override those from `mock_data.yml` when viewing `frontpage.html` template view.
+
+**Embeddable Ruby based override**
+
+* The ruby instance variable `@request_path` is now available to code in `mock_data.yml`
+* Create some code in your key that references @request_path such as:
+```Ruby
+editable_region:
+  some_region: |
+    <% if @request_path.basename.to_s == 'frontpage.yml'%>
+      <p>This content will show when looking at frontpage.yml</p>
+    <% else %>
+      <p>This content will show when looking at any other template</p>
+    <% end %>
+```
+* The above code if true will show the first `<p>` if false the second `<p>`.
+
+
+####Work Flow Integration/Preprocessors
 
 Get down with preprocessors:
   
