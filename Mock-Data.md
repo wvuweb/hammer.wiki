@@ -26,7 +26,7 @@ Then where the key was in the `mock_data.yml` place the following code
 
 This code snippet tells hammer to look for the file named `editable_regions.yml` in the `./data/` directory and include it into the `mock_data.yml`.
 
-You **must only*** partial whole keys, not their content, YAML will throw and error and your pages wont load.
+You **must only** partial whole keys, not their content, YAML will throw and error and your pages wont load.
 
 **DON'T DO**
 ```
