@@ -20,6 +20,25 @@ If you have a large mock data set say under your `editable_regions:` key you can
 
 Then where the key was in the `mock_data.yml` place the following code `<%= YAML::include("editable_regions.yml") %>`  This code tells hammer to look for the file named `editable_regions.yml` in the `./data/` directory and include it into the `mock_data.yml`.
 
+You must partial only whole keys, not their content, YAML will throw and error.
+
+**DON'T DO**
+```
+site_menu: |
+  <%= YAML::include("site_menu.yml") %>
+```
+
+** DO **
+```
+sub_menu: |
+  <ul>
+    <li>...</li>
+    ...
+  </ul>
+
+<%= YAML::include("site_menu.yml") %>
+```
+
 ##Embeddable Code
 
 Hammer `mock_data.yml` can also use Ruby code to [manipulate strings](http://www.tutorialspoint.com/ruby/ruby_strings.htm "Ruby Strings") or create menus as well as [Faker objects](https://github.com/stympy/faker) to auto generate words, paragraphs and sentences.
