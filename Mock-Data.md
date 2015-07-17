@@ -28,7 +28,7 @@ site_menu: |
   <%= YAML::include("site_menu.yml") %>
 ```
 
-** DO **
+**DO**
 ```
 sub_menu: |
   <ul>
