@@ -39,7 +39,7 @@ sub_menu: |
 <%= YAML::include("site_menu.yml") %>
 ```
 
-You can also have sub folders under `./data/`, just make sure to include the sub menu under the include `<%= YAML::include("menus/site_menu.yml") %>`
+You can also have sub folders under `./data/`, just make sure to include the sub folder under the include `<%= YAML::include("menus/site_menu.yml") %>`
 
 ##Embeddable Code
 
