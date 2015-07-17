@@ -39,6 +39,8 @@ sub_menu: |
 <%= YAML::include("site_menu.yml") %>
 ```
 
+You can also have sub folders under `./data/`, just make sure to include the sub menu under the include `<%= YAML::include("menus/site_menu.yml") %>`
+
 ##Embeddable Code
 
 Hammer `mock_data.yml` can also use Ruby code to [manipulate strings](http://www.tutorialspoint.com/ruby/ruby_strings.htm "Ruby Strings") or create menus as well as [Faker objects](https://github.com/stympy/faker) to auto generate words, paragraphs and sentences.
