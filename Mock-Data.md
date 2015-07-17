@@ -19,8 +19,10 @@ If you are familar with [Mock Builder](https://github.com/wvuweb/mock_builder "M
 If you have a large mock data set say under your `editable_regions:` key you can copy and paste that key into a new file and save it in a directory named `./data/` at the root of your theme.  If this directory does not already exist in your theme you will have to create it. 
 
 Then where the key was in the `mock_data.yml` place the following code 
+
 ```
-<%= YAML::include("editable_regions.yml") %>```
+<%= YAML::include("editable_regions.yml") %>
+```
 
 This code snippet tells hammer to look for the file named `editable_regions.yml` in the `./data/` directory and include it into the `mock_data.yml`.
 
