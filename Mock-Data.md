@@ -12,8 +12,11 @@ If you are familar with [Mock Builder](https://github.com/wvuweb/mock_builder "M
 1. Hammer allows [embeddable Ruby code](https://github.com/wvuweb/hammer/wiki/Mock-Data#embeddable-code)
 1. Support for [Faker](https://github.com/wvuweb/hammer/wiki/Mock-Data#faker) objects to help prefill content.
 1. Has a variety of [new keys](https://github.com/wvuweb/hammer/wiki/Mock-Data-Keys) that were not available in Mock Builder.
+1. Mock Data can be split into [partials](https://github.com/wvuweb/hammer/wiki/Mock-Data#partials) to help with longer `mock_data.yml` files.
 
+##Partials
 
+If you have a large mock data set say under your `editable_regions:` key you can copy and paste that key into a whole new file and save it in a `./data/` directory. Then in the keys place add  `<%= YAML::include("editable_regions.yml") %>`  This tells hammer to look for the file named `editable_regions.yml` in the `./data/` directory and include it into the `mock_data.yml`.
 
 ##Embeddable Code
 
@@ -226,4 +229,3 @@ blog:
         <p><%= Faker::Lorem.paragraph(3) %></p>
       published_at: 5 days ago
 ```
-
