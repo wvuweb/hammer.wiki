@@ -110,6 +110,8 @@ editable_region:
 * The above code if true will show the first `<p>` if false the second `<p>`.
 
 
+
+
 ####Work Flow Integration/Preprocessors
 
 Get down with preprocessors:
@@ -173,6 +175,8 @@ page:
     shared_content_2: |
       <p><%= Faker::Lorem.paragraph(2) %></p>
       <p><%= Faker::Lorem.paragraph(2) %></p>
+  javascript: |
+    alert('hello world, i am inserted before the body tag from mock_data.yml');
 
 pages:
   - id: 2
