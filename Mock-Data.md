@@ -109,7 +109,25 @@ editable_region:
 ```
 * The above code if true will show the first `<p>` if false the second `<p>`.
 
+####CleanSlate Page Properties
 
+You can mock both page data and page javascript.  While this content usually relies on cleanslate to store the data you can easily store the data in your `mock_data.yml` the only gotcha is that hammer does not really understand pages, and will load the same data for every page.
+
+#####Custom Page Javascript
+
+**NOTE** Javascript key on the page key needs to be followed by a `|` just like an HTML block otherwise `YAML` will complain.
+
+```
+  page:
+    id: 12
+    name: some-page-name
+    ...
+    javascript: |
+      alert('javascript here');
+      console.log('can be multiple lines');
+      confirm('will be inserted before the body tag close');
+```
+       
 
 
 ####Work Flow Integration/Preprocessors
