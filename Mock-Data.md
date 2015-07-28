@@ -111,13 +111,13 @@ editable_region:
 
 ####CleanSlate Page Properties
 
-You can mock both page data and page javascript.  While this content usually relies on cleanslate to store the data you can easily store the data in your `mock_data.yml` the only gotcha is that hammer does not really understand pages, and will load the same data for every page.
+You can mock both page data and page javascript.  While this content usually relies on [CleanSlate](http://cleanslatecms.wvu.edu) to store the data you can easily store the data in your `mock_data.yml` the only gotcha is that hammer does not really understand pages, and will load the same data for every page.
 
 #####Custom Page Javascript
 
 **NOTE** Javascript key on the page key needs to be followed by a `|` just like an HTML block otherwise `YAML` will complain.
 
-```
+```yaml
   page:
     id: 12
     name: some-page-name
@@ -127,8 +127,20 @@ You can mock both page data and page javascript.  While this content usually rel
       console.log('can be multiple lines');
       confirm('will be inserted before the body tag close');
 ```
-       
 
+#####Custom Page Data
+
+[CleanSlate](http://cleanslatecms.wvu.edu) custom page data is a powerful tool for manipulating your template creation arsenal.  To be able to mock this functionality just add the `data` key to the `page` key in your `mock_data.yml` file.  The `data` key is then followed with your custom data names and their values.
+
+```yaml
+  page: id
+  name: some-page-name
+  ...
+  data:
+    some_var_name: true
+    some_other_name: |
+      <h1>Can Store HTML if you want as the value</h1>
+```
 
 ####Work Flow Integration/Preprocessors
 
