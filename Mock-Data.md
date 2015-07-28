@@ -134,12 +134,12 @@ You can mock both page data and page javascript.  While this content usually rel
 
 ```yaml
   page: id
-  name: some-page-name
-  ...
-  data:
-    some_var_name: true
-    some_other_name: |
-      <h1>Can Store HTML if you want as the value</h1>
+    name: some-page-name
+    ...
+    data:
+      some_var_name: true
+      some_other_name: |
+        <h1>Can Store HTML if you want as the value</h1>
 ```
 
 ####Work Flow Integration/Preprocessors
