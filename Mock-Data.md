@@ -176,7 +176,7 @@ page:
       <p><%= Faker::Lorem.paragraph(2) %></p>
       <p><%= Faker::Lorem.paragraph(2) %></p>
   javascript: |
-    alert('hello world, i am inserted before the body tag from mock_data.yml');
+    alert('hello world, i am some javascript inserted before the body tag from mock_data.yml');
 
 pages:
   - id: 2
