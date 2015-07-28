@@ -20,7 +20,7 @@ If you have a large mock data set say under your `editable_regions:` key you can
 
 Then where the key was in the `mock_data.yml` place the following code 
 
-```
+```yaml
 <%= YAML::include("editable_regions.yml") %>
 ```
 
@@ -29,13 +29,13 @@ This code snippet tells hammer to look for the file named `editable_regions.yml`
 You **must only** partial whole keys, not their content, YAML will throw and error and your pages wont load.
 
 **DON'T DO**
-```
+```yaml
 site_menu: |
   <%= YAML::include("site_menu.yml") %>
 ```
 
 **DO**
-```
+```yaml
 sub_menu: |
   <ul>
     <li>...</li>
@@ -55,7 +55,7 @@ Hammer `mock_data.yml` can also use Ruby code to [manipulate strings](http://www
 
 **Example of embedded ruby code in an ancestor_menu tag**
 
-```YAML
+```yaml
 ancestor_menu: |
   <% pages = %w(Page1 Page2 Page3 Page4 Page5) %>
   <ul>
