@@ -130,7 +130,7 @@ You can mock both page data and page javascript.  While this content usually rel
 
 #####Custom Page Data
 
-[CleanSlate](http://cleanslatecms.wvu.edu) custom page data is a powerful tool for manipulating your template creation arsenal.  To be able to mock this functionality just add the `data` key to the `page` key in your `mock_data.yml` file.  The `data` key is then followed with your custom data names and their values.
+[CleanSlate](http://cleanslatecms.wvu.edu) custom page data is a powerful tool in your template creation arsenal.  To be able to mock this functionality just add the `data` key to the `page` key in your `mock_data.yml` file.  The `data` key is then followed with your custom data names and their values.
 
 ```yaml
   page: id
