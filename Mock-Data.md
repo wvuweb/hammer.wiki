@@ -292,4 +292,22 @@ blog:
         <p><%= Faker::Lorem.paragraph(5) %></p>
         <p><%= Faker::Lorem.paragraph(3) %></p>
       published_at: 5 days ago
+  archive:
+    monthly:
+      - item:
+          date: January 2016
+          count: 5
+          url: '#'
+      - item:
+          date: December 2015
+          count: 4
+          url: '#'
+      - item:
+          date: November 2015
+          count: 3
+          url: '#'
+      - item:
+          date: October 2015
+          count: 2
+          url: '#'
 ```
