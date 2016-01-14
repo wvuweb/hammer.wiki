@@ -182,6 +182,9 @@ site:
   id: 26
   name: "This is my site name"
   domain: "domain.wvu.edu"
+  data:
+    anykey: "This can be any value"
+    anotherkey: "Another Value"
 
 root: true 
 
