@@ -24,6 +24,6 @@ To get your grove on with Hammer, install it: [Install Hammer Virtual Machine](h
 
 #### About Hammer Mock Data
 
-Hammer is all about mock data.  Mock data allows you to "pre-fill" content that would normally be inserted by [CleanSlate CMS](http://cleanslatecms.wvu.edu).  This allows you to quickly iterate on designs and test real content scenarios before taking your templates live.
+Hammer is all about mock data.  Mock data allows you to "pre-fill" content that would normally be inserted by [CleanSlate CMS](http://cleanslatecms.wvu.edu).  This allows you to quickly iterate on designs and test real content scenarios before installing your themes on CleanSlate.
 
-[A deeper dive into Mock Data](https://github.com/wvuweb/hammer/wiki/Mock-Data)
+To learn more about Mock data read [A deeper dive into Mock Data](https://github.com/wvuweb/hammer/wiki/Mock-Data)
