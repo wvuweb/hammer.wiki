@@ -49,7 +49,7 @@ You can also have sub folders under `./data/`, just make sure to include the sub
 
 ##Shared Themes
 
-Shared themes are a way to easily re-use code structures that appear on many sites.  A good example is the [Code](https://stash.development.wvu.edu/projects/CST/repos/code/browse) theme.  This shared theme comes pre-installed in the [CleanSlate Toolkit](https://github.com/wvuweb/cleanslate-toolkit) theme.  
+Shared themes are a way to easily re-use code structures that appear on many sites.  A good example is the [Code](https://stash.development.wvu.edu/projects/CST/repos/code/browse) theme.  The Code theme theme comes pre-installed in the [CleanSlate Toolkit](https://github.com/wvuweb/cleanslate-toolkit) theme `mock_data.yml`.  
 
 To properly link shared partials you will need 3 things.  
 
