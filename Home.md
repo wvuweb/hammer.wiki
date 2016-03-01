@@ -22,8 +22,6 @@ To get your grove on with Hammer, install it: [Install Hammer Virtual Machine](h
 * The `mock_data.yml` file in Slate and CleanSlate have many differences. [Hammer mock_data.yml differences](https://github.com/wvuweb/hammer/wiki/Mock-Data#fundamental-differences)
 * Hammer works with pre-processing tools such as [CodeKit](https://incident57.com/codekit/), [Prepros](https://prepros.io/), [Gulp](http://gulpjs.com/), and [Grunt](http://gruntjs.com/).
 
-Then continue reading about the `mock_data.yml`
-
 #### About Hammer Mock Data
 
 Hammer is all about mock data.  Mock data allows you to "pre-fill" content that would normally be handled by [CleanSlate CMS](http://cleanslatecms.wvu.edu).  This allows you to quickly iterate on designs and test real content scenarios before taking your templates live.
