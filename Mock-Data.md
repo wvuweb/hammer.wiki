@@ -47,6 +47,38 @@ sub_menu: |
 
 You can also have sub folders under `./data/`, just make sure to include the sub folder under the include `<%= YAML::include("menus/site_menu.yml") %>`
 
+##Shared Themes
+
+Shared themes are a way to easily re-use code structures that appear on many sites.  A good example is the [Code](https://stash.development.wvu.edu/projects/CST/repos/code/browse) theme.  This shared theme comes pre-installed in the [CleanSlate Toolkit](https://github.com/wvuweb/cleanslate-toolkit) theme.  
+
+To properly link shared partials you will need 3 things.  
+
+1. Name of that same theme installed in CleanSlate
+1. Path to the shared partial.
+1. Folder name of local checked out theme  eg:  `~/Sites/cleanslate_themes/{name}`
+
+```
+shared_themes:
+  "(1) Theme Name":
+    "(2) Path": "(3) Local Folder Name"
+```
+
+An example: 
+
+```
+shared_themes:
+  "Code":
+    "layouts/masthead--v1" : "code"
+    "layouts/masthead--v1" : "code"
+    "layouts/footer__contact--v1": "code"
+    "layouts/footer__credits--v2": "code"
+    "layouts/footer__icons--v1": "code"
+    "layouts/browser-update-org--v2": "code"
+
+  "OtherSharedTheme":
+    "layouts/shared-partial" : "other-shared-theme"
+```
+
 ##Embeddable Code
 
 Hammer `mock_data.yml` can also use Ruby code to [manipulate strings](http://www.tutorialspoint.com/ruby/ruby_strings.htm "Ruby Strings") or create menus as well as [Faker objects](https://github.com/stympy/faker) to auto generate words, paragraphs and sentences.
