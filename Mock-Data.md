@@ -72,7 +72,7 @@ shared_themes:
 
 An example: 
 
-```
+```yaml
 shared_themes:
   "Code":
     "layouts/masthead--v1" : "code"
