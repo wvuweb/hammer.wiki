@@ -137,7 +137,7 @@ You can override the global `mock_data.yml` file in two ways.
 
 * The ruby instance variable `@request_path` is now available to code in `mock_data.yml`
 * Create some code in your key that references @request_path such as:
-```Ruby
+```yaml
 editable_region:
   some_region: |
     <% if @request_path.basename.to_s == 'frontpage.yml'%>
