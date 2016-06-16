@@ -42,13 +42,14 @@ site_menu: |
 
 **DO**
 ```yaml
+<%= YAML::include("site_menu.yml") %>
+
+with contents of:
 sub_menu: |
   <ul>
     <li>...</li>
     ...
   </ul>
-
-<%= YAML::include("site_menu.yml") %>
 ```
 
 You can also have sub folders under `./data/`, just make sure to include the sub folder under the include `<%= YAML::include("menus/site_menu.yml") %>`
