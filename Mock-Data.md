@@ -1,11 +1,17 @@
 ## A Deeper Dive into Mock Data!
 Mock data will make your design work flow easier.
 
-#####So you've used mock_builder before?  Awesome, if not no worries...
+#####So you've used [Mock Builder](https://github.com/wvuweb/mock_builder "Mock Builder") before?  Awesome, if not no worries...
 
-The `mock_data.yml` file is a YAML file. Don't know what YAML is here is a link that will help explain: [What is a YAML file?](http://learnxinyminutes.com/docs/yaml/).  But the short and sweet is that this file enables you to prefill or dynamically fill various tags and dynamic elements needed to be able to quickly iterate on your themes. 
+The `mock_data.yml` file is a YAML file. 
 
-If you are familar with [Mock Builder](https://github.com/wvuweb/mock_builder "Mock Builder") the Hammer  `mock_data.yml` file will look familiar if not identical to you right off the bat, However there are some differences you should be aware of.  
+Don't know what YAML is here is a link that will help explain: [What is a YAML file?](http://learnxinyminutes.com/docs/yaml/).  
+
+The short and sweet of the `mock_data.yml` file is that it is a data store, allowing you to dynamically fill the various radius tags so you can quickly iterate styles for your CleanSlate themes. 
+
+If you are familiar with [Mock Builder](https://github.com/wvuweb/mock_builder "Mock Builder") the Hammer  `mock_data.yml` file will look familiar if not identical to you right off the bat, 
+
+However, there are some differences you should be aware of.  
 
 ##Fundamental differences
 
