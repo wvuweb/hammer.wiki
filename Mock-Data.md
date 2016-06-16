@@ -183,7 +183,7 @@ You can mock both page data and page javascript.  While this content usually rel
 ```
 
 ####Get Page
-`<r:get_page id="123"></r:get_page>` tag in will change the pages context of the contained tags.  `<r:get_page/`> uses the `mock_data.yml` files `pages:` key and looks for a page with the `id: 123`.
+`<r:get_page id="123"></r:get_page>` tag changes the current pages data context of it's contained tags.  `<r:get_page/`> uses the `mock_data.yml` files `pages:` key and looks for a page with the `id: 123` and then loads that pages data for output.
 
 ```yaml
 page:
