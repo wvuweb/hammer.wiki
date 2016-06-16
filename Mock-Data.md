@@ -175,6 +175,9 @@ You can mock both page data and page javascript.  While this content usually rel
         <h1>Can Store HTML if you want as the value</h1>
 ```
 
+####Get Page
+`<r:get_page id="123"></r:get_page>` tag in will change the pages context of the contained tags.  `<r:get_page/`> uses the `mock_data.yml` files `pages:` key and looks for a page with the `id: 123`.
+
 ####Work Flow Integration/Preprocessors
 
 Get down with preprocessors:
