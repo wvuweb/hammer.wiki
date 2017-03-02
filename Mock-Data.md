@@ -262,6 +262,7 @@ page:
   updated_at: today
   created_at: two weeks ago
   published_at: now
+  default_page: true
   data:
     some_key: some_data_value
     another_key: some_other_value
