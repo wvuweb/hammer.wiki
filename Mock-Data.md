@@ -231,7 +231,7 @@ shared_themes:
     "some/other/path/template": "theme-folder-name"
     "another/path/template": "theme-folder-name"
 
-show_editable_region: false  #If true a div with `border: 1px dashed red` will be injected into the content of the region
+show_editable_regions: false  #If true a div with `border: 1px dashed red` will be injected into the content of the region
 
 editable_region:
   main: This is content for the main editable region. Change what it says in the mock_data.yml file.
