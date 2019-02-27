@@ -1,7 +1,8 @@
 ## A Deeper Dive into Mock Data!
-Mock data will make your design work flow easier.
 
-#####So you've used [Mock Builder](https://github.com/wvuweb/mock_builder "Mock Builder") before?  Awesome, if not no worries...
+Mock data will make your design workflow easier.
+
+##### So you've used [Mock Builder](https://github.com/wvuweb/mock_builder "Mock Builder") before?  Awesome, if not no worries...
 
 The `mock_data.yml` file is a YAML file. 
 
@@ -13,14 +14,14 @@ If you are familiar with [Mock Builder](https://github.com/wvuweb/mock_builder "
 
 However, there are some differences you should be aware of.  
 
-##Fundamental differences
+## Fundamental differences
 
 1. Hammer allows [embeddable Ruby code](https://github.com/wvuweb/hammer/wiki/Mock-Data#embeddable-code)
 1. Support for [Faker](https://github.com/wvuweb/hammer/wiki/Mock-Data#faker) objects to help prefill content.
 1. Has a variety of [new keys](https://github.com/wvuweb/hammer/wiki/Mock-Data-Keys) that were not available in Mock Builder.
 1. Mock Data can be split into [partials](https://github.com/wvuweb/hammer/wiki/Mock-Data#partials) to help with longer `mock_data.yml` files.
 
-##Partials
+## Partials
 
 If you have a large mock data set say under your `editable_regions:` key you can copy and paste that key into a new file and save it in a directory named `./data/` at the root of your theme.  If this directory does not already exist in your theme you will have to create it. 
 
@@ -52,11 +53,11 @@ sub_menu: |
   </ul>
 ```
 
-You can also have sub folders under `./data/`, just make sure to include the sub folder under the include `<%= YAML::include("menus/site_menu.yml") %>`
+You can also have subfolders under `./data/`, just make sure to include the subfolder under the include `<%= YAML::include("menus/site_menu.yml") %>`
 
-##Shared Themes
+## Shared Themes
 
-Shared themes are a way to easily re-use code structures that appear on many sites.  A good example is the [Code](https://stash.development.wvu.edu/projects/CST/repos/code/browse) theme.  The Code theme theme comes pre-installed in the [CleanSlate Toolkit](https://github.com/wvuweb/cleanslate-toolkit) theme `mock_data.yml`.  
+Shared themes are a way to easily re-use code structures that appear on many sites. A good example is the [Code](https://stash.development.wvu.edu/projects/CST/repos/code/browse) theme. The Code theme comes pre-installed in the [CleanSlate Toolkit](https://github.com/wvuweb/cleanslate-toolkit) theme `mock_data.yml`.  
 
 To properly link shared partials you will need 3 things.  
 
@@ -86,11 +87,11 @@ shared_themes:
     "layouts/shared-partial" : "other-shared-theme"
 ```
 
-##Embeddable Code
+## Embeddable Code
 
-Hammer `mock_data.yml` can also use Ruby code to [manipulate strings](http://www.tutorialspoint.com/ruby/ruby_strings.htm "Ruby Strings") or create menus as well as [Faker objects](https://github.com/stympy/faker) to auto generate words, paragraphs and sentences.
+Hammer `mock_data.yml` can also use Ruby code to [manipulate strings](http://www.tutorialspoint.com/ruby/ruby_strings.htm "Ruby Strings") or create menus as well as [Faker objects](https://github.com/stympy/faker) to auto-generate words, paragraphs, and sentences.
 
-###Embedded Ruby Code
+### Embedded Ruby Code
 
 **Example of embedded ruby code in an ancestor_menu tag**
 
@@ -104,7 +105,7 @@ ancestor_menu: |
   </ul>
 ```
 
-###Faker
+### Faker
 
 [Faker](https://github.com/stympy/faker) is a library for generating fake data such as names, addresses, and phone numbers.
 
@@ -121,9 +122,9 @@ editable_region:
      <div class="title"><%= Faker::Name.title %></div>
      <div class="addr"><%= Faker::Address.street_address %> <%= Faker::Address.city %> <%= Faker::Address.zip %></div>
 ```
-###Advanced functionality
+### Advanced functionality
 
-####`mock_data.yml` key overrides.
+#### `mock_data.yml` key overrides.
 
 You can override the global `mock_data.yml` file in two ways.
 
@@ -148,11 +149,11 @@ editable_region:
 ```
 * The above code if true will show the first `<p>` if false the second `<p>`.
 
-####CleanSlate Page Properties
+#### CleanSlate Page Properties
 
 You can mock both page data and page javascript.  While this content usually relies on [CleanSlate](http://cleanslatecms.wvu.edu) to store the data you can easily store the data in your `mock_data.yml` the only gotcha is that hammer does not really understand pages, and will load the same data for every page.
 
-#####Custom Page Javascript
+##### Custom Page Javascript
 
 **NOTE** Javascript key on the page key needs to be followed by a `|` just like an HTML block otherwise `YAML` will complain.
 
@@ -167,7 +168,7 @@ You can mock both page data and page javascript.  While this content usually rel
       confirm('will be inserted before the body tag close');
 ```
 
-#####Custom Page Data
+##### Custom Page Data
 
 [CleanSlate](http://cleanslatecms.wvu.edu) custom page data is a powerful tool in your template creation arsenal.  To be able to mock this functionality just add the `data` key to the `page` key in your `mock_data.yml` file.  The `data` key is then followed with your custom data names and their values.
 
@@ -182,7 +183,7 @@ You can mock both page data and page javascript.  While this content usually rel
         <h1>Can Store HTML if you want as the value</h1>
 ```
 
-####Get Page
+#### Get Page
 `<r:get_page id="123"></r:get_page>` tag changes the current pages data context of it's contained tags.  `<r:get_page/`> uses the `mock_data.yml` files `pages:` key and looks for a page with the `id: 123` and then loads that pages data for output.
 
 ```yaml
@@ -204,7 +205,7 @@ pages:
 <r:get_page/>
 ```
 
-####Work Flow Integration/Preprocessors
+#### Work Flow Integration/Preprocessors
 
 Get down with preprocessors:
   
@@ -214,7 +215,7 @@ Get down with preprocessors:
 
 
 
-##Example of a `mock_data.yml` file
+## Example of a `mock_data.yml` file
 
 **Example:** Mock data file for cleanslate/hammer
 
