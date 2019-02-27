@@ -252,7 +252,7 @@ site:
 root: true 
 
 page:
-  id: 1
+  id: 1 # This number must match the ID of the current blog you want to display
   name: "Test Page 1"
   slug: "test-page-1"
   meta_description: "Hello World"
@@ -324,7 +324,7 @@ ancestor_menu: |
   </ul>
 
 blog:
-  - id: 1
+  - id: 1 # This number must match the ID from the `page` key to display the content below.
     name: Blog Name
     articles:
       - article: 
@@ -378,7 +378,7 @@ blog:
             date: October 2015
             count: 2
             url: '#'
-  - id: 2
+  - id: 2 # This number must match the ID from the `page` key to display the content below.
     name: Blog Name 2
     articles:
       - article: 
