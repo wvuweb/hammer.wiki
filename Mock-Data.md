@@ -2,8 +2,6 @@
 
 Mock data will make your design workflow easier.
 
-##### So you've used [Mock Builder](https://github.com/wvuweb/mock_builder "Mock Builder") before?  Awesome, if not no worries...
-
 The `mock_data.yml` file is a YAML file. 
 
 Don't know what YAML is here is a link that will help explain: [What is a YAML file?](http://learnxinyminutes.com/docs/yaml/).  
