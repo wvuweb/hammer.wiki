@@ -1,6 +1,6 @@
 ## Dive into Mock Data!
 
-Mock data will make your design workflow easier.
+Mock data will make your template design workflow easier.
 
 The `mock_data.yml` file is a YAML file. 
 
