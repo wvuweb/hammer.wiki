@@ -2,9 +2,10 @@
 
 Mock data will make your template design workflow easier.
 
-The `mock_data.yml` file is a YAML file. 
+### What is mock data?
+The `mock_data.yml` file is just a simple YAML file. 
 
-Don't know what YAML is here is a link that will help explain: [What is a YAML file?](http://learnxinyminutes.com/docs/yaml/).  
+If you don't know what YAML is here is a link that will help explain: [What is a YAML file?](http://learnxinyminutes.com/docs/yaml/).  
 
 The short and sweet of the `mock_data.yml` file is that it is a data store, allowing you to dynamically fill the various radius tags so you can quickly iterate styles for your CleanSlate themes. 
 
