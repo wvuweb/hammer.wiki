@@ -8,30 +8,24 @@ Don't know what YAML is here is a link that will help explain: [What is a YAML f
 
 The short and sweet of the `mock_data.yml` file is that it is a data store, allowing you to dynamically fill the various radius tags so you can quickly iterate styles for your CleanSlate themes. 
 
-If you are familiar with [Mock Builder](https://github.com/wvuweb/mock_builder "Mock Builder") the Hammer  `mock_data.yml` file will look familiar if not identical to you right off the bat, 
-
-However, there are some differences you should be aware of.  
-
-## Fundamental differences
-
+## Supports
 1. Hammer allows [embeddable Ruby code](https://github.com/wvuweb/hammer/wiki/Mock-Data#embeddable-code)
 1. Support for [Faker](https://github.com/wvuweb/hammer/wiki/Mock-Data#faker) objects to help prefill content.
-1. Has a variety of [new keys](https://github.com/wvuweb/hammer/wiki/Mock-Data-Keys) that were not available in Mock Builder.
 1. Mock Data can be split into [partials](https://github.com/wvuweb/hammer/wiki/Mock-Data#partials) to help with longer `mock_data.yml` files.
 
 ## Partials
 
 If you have a large mock data set say under your `editable_regions:` key you can copy and paste that key into a new file and save it in a directory named `./data/` at the root of your theme.  If this directory does not already exist in your theme you will have to create it. 
 
-Then where the key was in the `mock_data.yml` place the following code 
+Then replace the key `editable_regions:`in the `mock_data.yml` and add the following code 
 
 ```yaml
 <%= YAML::include("editable_regions.yml") %>
 ```
 
-This code snippet tells hammer to look for the file named `editable_regions.yml` in the `./data/` directory and include it into the `mock_data.yml`.
+This code snippet tells hammer to look for the file named `editable_regions.yml` in the `./data/` directory and include it.
 
-You **must only** partial whole keys, not their content, YAML will throw and error and your pages wont load.
+You **must** partial whole keys, not their content, YAML will throw and error and your pages wont load.
 
 **DON'T DO**
 ```yaml
@@ -41,9 +35,13 @@ site_menu: |
 
 **DO**
 ```yaml
-<%= YAML::include("site_menu.yml") %>
+some_other_key: |
+  "Key content"
 
-with contents of:
+<%= YAML::include("site_menu.yml") %>
+```
+site_menu.yml with contents of:
+```yaml
 sub_menu: |
   <ul>
     <li>...</li>
@@ -51,7 +49,10 @@ sub_menu: |
   </ul>
 ```
 
-You can also have subfolders under `./data/`, just make sure to include the subfolder under the include `<%= YAML::include("menus/site_menu.yml") %>`
+You can also have subfolders under `./data/`, just make sure to include the subfolder in the path: 
+```yaml
+<%= YAML::include("menus/site_menu.yml") %>
+```
 
 ## Shared Themes
 
