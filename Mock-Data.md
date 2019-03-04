@@ -1,4 +1,4 @@
-## A Deeper Dive into Mock Data!
+## Dive into Mock Data!
 
 Mock data will make your design workflow easier.
 
