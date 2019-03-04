@@ -7,7 +7,7 @@ The `mock_data.yml` file is just a simple YAML file.
 
 If you don't know what YAML is here is a link that will help explain: [What is a YAML file?](http://learnxinyminutes.com/docs/yaml/).  
 
-The short and sweet of the `mock_data.yml` file is that it is a data store, allowing you to dynamically fill the various radius tags so you can quickly iterate styles for your CleanSlate themes. 
+The short and sweet of it is that the `mock_data.yml` is a data store.  it allows you to dynamically fill the your templates radius tags so you can quickly iterate on theme styles for your CleanSlate themes with out the git commit/push workflow.
 
 ## Supports
 1. Hammer allows [embeddable Ruby code](https://github.com/wvuweb/hammer/wiki/Mock-Data#embeddable-code)
