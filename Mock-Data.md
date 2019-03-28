@@ -341,10 +341,11 @@ blog:
         created_by:
           first_name: "<%= Faker::Name.first_name %>"
           last_name: "<%= Faker::Name.last_name %>"
-        content: |
-          <p><%= Faker::Lorem.paragraph(2) %></p>
-          <p><%= Faker::Lorem.paragraph(5) %></p>
-          <p><%= Faker::Lorem.paragraph(3) %></p>
+        content: 
+          some_region: |
+            "<%= Faker::Lorem.paragraph(4) %>"
+          some_other_region: |
+            "<%= Faker::Lorem.paragraph
         published_at: "2 days ago"
       - article:
         id: "22"
@@ -353,10 +354,11 @@ blog:
         created_by:
           first_name: "<%= Faker::Name.first_name %>"
           last_name: "<%= Faker::Name.last_name %>"
-        content: |
-          <p><%= Faker::Lorem.paragraph(2) %></p>
-          <p><%= Faker::Lorem.paragraph(5) %></p>
-          <p><%= Faker::Lorem.paragraph(3) %></p>
+        content: 
+          some_region: |
+            "<%= Faker::Lorem.paragraph(4) %>"
+          some_other_region: |
+            "<%= Faker::Lorem.paragraph
         published_at: "2 weeks ago"
       - article:
         id: "33"
@@ -365,10 +367,11 @@ blog:
         created_by:
           first_name: "<%= Faker::Name.first_name %>"
           last_name: "<%= Faker::Name.last_name %>"
-        content: |
-          <p>"Death twitches my ear. 'Live,' he says, 'I am coming.'" - Virgil</p>
-          <p><%= Faker::Lorem.paragraph(5) %></p>
-          <p><%= Faker::Lorem.paragraph(3) %></p>
+        content: 
+          some_region: |
+            "<%= Faker::Lorem.paragraph(4) %>"
+          some_other_region: |
+            "<%= Faker::Lorem.paragraph
         published_at: "6 months ago"
     archive:
       monthly:
