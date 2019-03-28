@@ -398,10 +398,11 @@ blog:
         created_by:
           first_name: "<%= Faker::Name.first_name %>"
           last_name: "<%= Faker::Name.last_name %>"
-        content: |
-          <p><%= Faker::Lorem.paragraph(2) %></p>
-          <p><%= Faker::Lorem.paragraph(5) %></p>
-          <p><%= Faker::Lorem.paragraph(3) %></p>
+        content: 
+          some_region: |
+            "<%= Faker::Lorem.paragraphs(4) %>"
+          some_other_region: |
+            "<%= Faker::Lorem.paragraphs(4) %>"
         published_at: "4 days ago"
       - article:
         id: "55"
@@ -410,10 +411,11 @@ blog:
         created_by:
           first_name: "<%= Faker::Name.first_name %>"
           last_name: "<%= Faker::Name.last_name %>"
-        content: |
-          <p><%= Faker::Lorem.paragraph(2) %></p>
-          <p><%= Faker::Lorem.paragraph(5) %></p>
-          <p><%= Faker::Lorem.paragraph(3) %></p>
+        content: 
+          some_region: |
+            "<%= Faker::Lorem.paragraphs(4) %>"
+          some_other_region: |
+            "<%= Faker::Lorem.paragraphs(4) %>"
         published_at: "3 months ago"
       - article:
         id: "66"
@@ -422,10 +424,11 @@ blog:
         created_by:
           first_name: "<%= Faker::Name.first_name %>"
           last_name: "<%= Faker::Name.last_name %>"
-        content: |
-          <p><%= Faker::Lorem.paragraph(2) %></p>
-          <p><%= Faker::Lorem.paragraph(5) %></p>
-          <p><%= Faker::Lorem.paragraph(3) %></p>
+        content: 
+          some_region: |
+            "<%= Faker::Lorem.paragraphs(4) %>"
+          some_other_region: |
+            "<%= Faker::Lorem.paragraphs(4) %>"
         published_at: "2 years ago"
     archive:
       monthly:
