@@ -400,9 +400,9 @@ blog:
           last_name: "<%= Faker::Name.last_name %>"
         content: 
           some_region: |
-            "<%= Faker::Lorem.paragraphs(4) %>"
+            "<%= Faker::Lorem.paragraph(4) %>"
           some_other_region: |
-            "<%= Faker::Lorem.paragraphs(4) %>"
+            "<%= Faker::Lorem.paragraph(4) %>"
         published_at: "4 days ago"
       - article:
         id: "55"
@@ -413,9 +413,9 @@ blog:
           last_name: "<%= Faker::Name.last_name %>"
         content: 
           some_region: |
-            "<%= Faker::Lorem.paragraphs(4) %>"
+            "<%= Faker::Lorem.paragraph(4) %>"
           some_other_region: |
-            "<%= Faker::Lorem.paragraphs(4) %>"
+            "<%= Faker::Lorem.paragraph(4) %>"
         published_at: "3 months ago"
       - article:
         id: "66"
@@ -426,9 +426,9 @@ blog:
           last_name: "<%= Faker::Name.last_name %>"
         content: 
           some_region: |
-            "<%= Faker::Lorem.paragraphs(4) %>"
+            "<%= Faker::Lorem.paragraph(4) %>"
           some_other_region: |
-            "<%= Faker::Lorem.paragraphs(4) %>"
+            "<%= Faker::Lorem.paragraph(4) %>"
         published_at: "2 years ago"
     archive:
       monthly:
