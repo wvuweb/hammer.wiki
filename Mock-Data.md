@@ -228,9 +228,6 @@ shared_themes:
     "layouts/footer__credits--v2": "code"
     "layouts/footer__icons--v2": "code"
     "layouts/browser-update-org--v2": "code"
-  "Some Other Theme":
-    "some/other/path/template": "theme-folder-name"
-    "another/path/template": "theme-folder-name"
 
 show_editable_regions: false  #If true a div with `border: 1px dashed red` will be injected into the content of the region
 
@@ -250,7 +247,7 @@ site:
     anykey: "This can be any value"
     anotherkey: "Another Value"
 
-root: true 
+root: true
 
 page:
   id: 1 # This number must match the ID of the current blog you want to display
@@ -282,7 +279,7 @@ pages:
     name: "Study of Birds"
     slug: "study-of-birds"
     url: "#study-of-birds"
-    meta_description: "<%= Faker::Lorem.paragraph(5) %>"
+    meta_description: <%= Faker::Lorem.paragraph(5) %>
     title: "Study of Birds"
     alternate_name: "Ornithology"
     depth: 1
@@ -290,7 +287,7 @@ pages:
     name: "Study of Fish"
     slug: "study-of-fish"
     url: "#study-of-fish"
-    meta_description: "<%= Faker::Lorem.paragraph(5) %>"
+    meta_description: <%= Faker::Lorem.paragraph(5) %>
     title: "Study of Fish"
     alternate_name: "Ichthyology"
     depth: 1
@@ -335,48 +332,48 @@ blog:
     name: Blog Name
     articles:
       - article:
-        id: "11"
+        id: 11
         name: "This is my most recent blog post and hopefully long enough to span two lines."
-        title: "<%= Faker::Lorem.sentence(1) %>"
+        title: <%= Faker::Lorem.sentence(1) %>
         created_by:
-          first_name: "<%= Faker::Name.first_name %>"
-          last_name: "<%= Faker::Name.last_name %>"
-        content: 
+          first_name: <%= Faker::Name.first_name %>
+          last_name: <%= Faker::Name.last_name %>
+        content:
           some_region: |
-            "<%= Faker::Lorem.paragraph(4) %>"
+            <%= Faker::Lorem.paragraph(4) %>
           some_other_region: |
-            "<%= Faker::Lorem.paragraph
+            <%= Faker::Lorem.paragraph %>
         tags:
           - some-tag
           - some-other-tag
         published_at: "2 days ago"
       - article:
-        id: "22"
-        name: "<%= Faker::Lorem.sentence(1) %>"
-        title: "<%= Faker::Lorem.sentence(1) %>"
+        id: 22
+        name: <%= Faker::Lorem.sentence(1) %>
+        title: <%= Faker::Lorem.sentence(1) %>
         created_by:
-          first_name: "<%= Faker::Name.first_name %>"
-          last_name: "<%= Faker::Name.last_name %>"
-        content: 
+          first_name: <%= Faker::Name.first_name %>
+          last_name: <%= Faker::Name.last_name %>
+        content:
           some_region: |
-            "<%= Faker::Lorem.paragraph(4) %>"
+            <%= Faker::Lorem.paragraph(4) %>
           some_other_region: |
-            "<%= Faker::Lorem.paragraph
+            <%= Faker::Lorem.paragraph(4) %>
         tags:
           - some-other-tag
         published_at: "2 weeks ago"
       - article:
-        id: "33"
+        id: 33
         name: "My First Blog Post"
-        title: "<%= Faker::Lorem.sentence(1) %>"
+        title: <%= Faker::Lorem.sentence(1) %>
         created_by:
-          first_name: "<%= Faker::Name.first_name %>"
-          last_name: "<%= Faker::Name.last_name %>"
-        content: 
+          first_name: <%= Faker::Name.first_name %>
+          last_name: <%= Faker::Name.last_name %>
+        content:
           some_region: |
-            "<%= Faker::Lorem.paragraph(4) %>"
+            <%= Faker::Lorem.paragraph(4) %>
           some_other_region: |
-            "<%= Faker::Lorem.paragraph
+            <%= Faker::Lorem.paragraph(4) %>
         tags:
           - some-tag
         published_at: "6 months ago"
@@ -402,67 +399,68 @@ blog:
     name: Blog Name 2
     articles:
       - article:
-        id: "44"
-        name: "<%= Faker::Lorem.sentence(1) %>"
-        title: "<%= Faker::Lorem.sentence(1) %>"
+        id: 44
+        name: <%= Faker::Lorem.sentence(1) %>
+        title: <%= Faker::Lorem.sentence(1) %>
         created_by:
-          first_name: "<%= Faker::Name.first_name %>"
-          last_name: "<%= Faker::Name.last_name %>"
-        content: 
+          first_name: <%= Faker::Name.first_name %>
+          last_name: <%= Faker::Name.last_name %>
+        content:
           some_region: |
-            "<%= Faker::Lorem.paragraph(4) %>"
+            <%= Faker::Lorem.paragraph(4) %>
           some_other_region: |
-            "<%= Faker::Lorem.paragraph(4) %>"
+            <%= Faker::Lorem.paragraph(4) %>
         tags:
           - some-tag
           - some-other-tag
         published_at: "4 days ago"
       - article:
-        id: "55"
-        name: "<%= Faker::Lorem.sentence(1) %>"
-        title: "<%= Faker::Lorem.sentence(1) %>"
+        id: 55
+        name: <%= Faker::Lorem.sentence(1) %>
+        title: <%= Faker::Lorem.sentence(1) %>
         created_by:
-          first_name: "<%= Faker::Name.first_name %>"
-          last_name: "<%= Faker::Name.last_name %>"
-        content: 
+          first_name: <%= Faker::Name.first_name %>
+          last_name: <%= Faker::Name.last_name %>
+        content:
           some_region: |
-            "<%= Faker::Lorem.paragraph(4) %>"
+            <%= Faker::Lorem.paragraph(4) %>
           some_other_region: |
-            "<%= Faker::Lorem.paragraph(4) %>"
+            <%= Faker::Lorem.paragraph(4) %>
         tags:
           - some-tag
         published_at: "3 months ago"
       - article:
-        id: "66"
-        name: "<%= Faker::Lorem.sentence(1) %>"
-        title: "<%= Faker::Lorem.sentence(1) %>"
+        id: 66
+        name: <%= Faker::Lorem.sentence(1) %>
+        title: <%= Faker::Lorem.sentence(1) %>
         created_by:
-          first_name: "<%= Faker::Name.first_name %>"
-          last_name: "<%= Faker::Name.last_name %>"
-        content: 
+          first_name: <%= Faker::Name.first_name %>
+          last_name: <%= Faker::Name.last_name %>
+        content:
           some_region: |
-            "<%= Faker::Lorem.paragraph(4) %>"
+            <%= Faker::Lorem.paragraph(4) %>
           some_other_region: |
-            "<%= Faker::Lorem.paragraph(4) %>"
+            <%= Faker::Lorem.paragraph(4) %>
         tags:
           - some-other-tag
         published_at: "2 years ago"
     archive:
       monthly:
         - item:
-            date: January 2016
+            date: "January 2016"
             count: 5
             url: '#'
         - item:
-            date: December 2015
+            date: "December 2015"
             count: 4
             url: '#'
         - item:
-            date: November 2015
+            date: "November 2015"
             count: 3
             url: '#'
         - item:
-            date: October 2015
+            date: "October 2015"
             count: 2
             url: '#'
+
 ```
