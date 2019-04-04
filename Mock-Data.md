@@ -498,7 +498,11 @@ We are making this change so the developer no longer needs to declare each parti
 Prior to `v1.0.0` template mock_data.yml file overrides were placed in the root directory of the theme.  In order to clean this up and put similar files together these files should exist a `/data` folder in the root of your theme.
 
 Previous location:
-`/path-to-theme/theme/frontpage.yml` would get loaded when `frontpage.html` was displayed.
+```
+/path-to-theme/theme/frontpage.yml  # YML would get loaded when frontpage.html was displayed.
+``` 
 
 New location as of Hammer version `v1.1.3`:
-`/path-to-theme/theme/data/frontpage.yml` will get loaded when `frontpage.html` is displayed.
+```
+/path-to-theme/theme/data/frontpage.yml # YML will get loaded when frontpage.html is displayed.
+``` 
