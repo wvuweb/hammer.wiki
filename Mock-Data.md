@@ -464,3 +464,32 @@ blog:
             url: '#'
 
 ```
+
+## Depreciation Notice: Changes to mock data file syntax.
+
+We try and make continual improvements to Hammer to make life easier for the developer to develop themes. Moving forward we will be adding depreciation notices for syntax changes in Hammer mock data in an attempt to reduce the clutter of previous implementations.  In this section, we will outline these changes and how to update your mock_data.yml
+
+#### Shared Themes Syntax
+
+Previously: 
+```yml
+shared_themes:
+  "Code":
+    "layouts/browser-update-org--v2": "code"
+    "layouts/footer__contact--v1": "code"
+    "layouts/footer__credits--v2": "code"
+    "layouts/footer__icons--v2": "code"
+  "University Relations: WVU Design System Components":
+    "components/wvu-action-hero": "wvu-design-system-components"
+    "components/wvu-backpage-header": "wvu-design-system-components"
+```
+
+New syntax as of Hammer version `v1.1.3`:
+```yml
+shared_themes:
+  "Code": "code"
+  "University Relations: WVU Design System Components": "wvu-design-system-components"
+```
+
+We are making this change so the developer no longer needs to declare each partial they are using, rather only mapping the Cleanslate theme name syntax `Code` to the local folder that the theme `code` was checked out in their `cleanslate_theme` directory.
+
