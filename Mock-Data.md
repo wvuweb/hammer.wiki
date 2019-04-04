@@ -471,7 +471,7 @@ We try and make continual improvements to Hammer to make life easier for the dev
 
 #### Shared Themes Syntax
 
-Previously: 
+Previous Hammer versions: 
 ```yml
 shared_themes:
   "Code":
