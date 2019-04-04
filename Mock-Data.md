@@ -469,7 +469,7 @@ blog:
 
 We try and make continual improvements to Hammer to make life easier for the developer to develop themes. Moving forward we will be adding depreciation notices for syntax changes in Hammer mock data in an attempt to reduce the clutter of previous implementations.  In this section, we will outline these changes and how to update your mock_data.yml
 
-#### Shared Themes Syntax
+### [Shared Themes Syntax](https://github.com/wvuweb/hammer/wiki/Mock-Data/_edit#shared-themes)
 
 Previous Hammer versions: 
 ```yml
@@ -493,3 +493,12 @@ shared_themes:
 
 We are making this change so the developer no longer needs to declare each partial they are using, rather only mapping the Cleanslate theme name syntax `Code` to the local folder that the theme `code` was checked out in their `cleanslate_theme` directory.
 
+### [Template YML override file location](https://github.com/wvuweb/hammer/wiki/Mock-Data/_edit#advanced-functionality)  
+
+Prior to `v1.0.0` template mock_data.yml file overrides were placed in the root directory of the theme.  In order to clean this up and put similar files together these files should exist a `/data` folder in the root of your theme.
+
+Previous location:
+`/path-to-theme/theme/frontpage.yml` would get loaded when `frontpage.html` was displayed.
+
+New location as of Hammer version `v1.1.3`:
+`/path-to-theme/theme/data/frontpage.yml` will get loaded when `frontpage.html` is displayed.
