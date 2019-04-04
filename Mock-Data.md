@@ -495,7 +495,7 @@ We are making this change so the developer no longer needs to declare each parti
 
 ### [Template YML override file location](https://github.com/wvuweb/hammer/wiki/Mock-Data/_edit#advanced-functionality)  
 
-Prior to `v1.0.0` template mock_data.yml file overrides were placed in the root directory of the theme.  In order to clean this up and put similar files together these files should exist a `/data` folder in the root of your theme.
+Prior to `v1.0.0` template mock_data.yml file overrides were placed in the root directory of the theme.  In order to clean this up and put similar files together these files should exist in a `/data` folder in the root of your theme.
 
 Previous location:
 ```
