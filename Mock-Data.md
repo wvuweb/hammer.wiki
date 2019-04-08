@@ -71,7 +71,7 @@ shared_themes:
   "Code": "code"
 ```
 
-### Prior to Hammer v1.1.3 this is now depreciated
+#### Prior to Hammer v1.1.3 this is now depreciated
 
 To properly link shared partials you will need 3 things.  
 
