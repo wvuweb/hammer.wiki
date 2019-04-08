@@ -59,13 +59,27 @@ You can also have subfolders under `./data/`, just make sure to include the subf
 
 Shared themes are a way to easily re-use code structures that appear on many sites. A good example is the [Code](https://stash.development.wvu.edu/projects/CST/repos/code/browse) theme. The Code theme comes pre-installed in the [CleanSlate Toolkit](https://github.com/wvuweb/cleanslate-toolkit) theme `mock_data.yml`.  
 
+```
+shared_themes:
+  "CleanSlate Theme Name":  "Local Folder"
+```
+
+Example:
+
+```
+shared_themes:
+  "Code": "code"
+```
+
+### Prior to Hammer v1.1.3 this is now depreciated
+
 To properly link shared partials you will need 3 things.  
 
 1. Name of that same theme installed in CleanSlate
 1. Path to the shared partial.
 1. Folder name of local checked out theme  eg:  `~/Sites/cleanslate_themes/{name}`
 
-```
+``` Prior to Hammer v1.1.3 this is now depreciated
 shared_themes:
   "(1) Theme Name":
     "(2) Path": "(3) Local Folder Name"
