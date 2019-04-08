@@ -79,7 +79,7 @@ To properly link shared partials you will need 3 things.
 1. Path to the shared partial.
 1. Folder name of local checked out theme  eg:  `~/Sites/cleanslate_themes/{name}`
 
-``` Prior to Hammer v1.1.3 this is now depreciated
+``` Prior to Hammer v1.1.3 [this format is now depreciated](https://github.com/wvuweb/hammer/wiki/Mock-Data#shared-themes-syntax)
 shared_themes:
   "(1) Theme Name":
     "(2) Path": "(3) Local Folder Name"
