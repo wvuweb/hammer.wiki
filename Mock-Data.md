@@ -275,6 +275,9 @@ page:
   created_at: two weeks ago
   published_at: now
   default_page: true
+  tags:
+    - "some_value"
+    - "some_other_value"
   data:
     some_key: some_data_value
     another_key: some_other_value
@@ -297,6 +300,18 @@ pages:
     title: "Study of Birds"
     alternate_name: "Ornithology"
     depth: 1
+    updated_at: today
+    created_at: two weeks ago
+    published_at: now
+    tags:
+      - "some_other"
+    data:
+      some_key: some_data_value
+      another_key: some_other_value
+    content:
+      shared_content: |
+        <p><%= Faker::Lorem.paragraph(2) %></p>
+      <p><%= Faker::Lorem.paragraph(2) %></p>
   - id: 3
     name: "Study of Fish"
     slug: "study-of-fish"
@@ -305,6 +320,17 @@ pages:
     title: "Study of Fish"
     alternate_name: "Ichthyology"
     depth: 1
+    updated_at: today
+    created_at: two weeks ago
+    published_at: now
+    tags:
+      - "some_other_value"
+    data:
+      some_key: some_data_value
+      another_key: some_other_value
+    content:
+      shared_content: |
+        <p><%= Faker::Lorem.paragraph(2) %></p>
 
 if_page_depth_eq: 1
 if_page_depth_gt: 1
