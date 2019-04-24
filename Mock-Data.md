@@ -234,6 +234,10 @@ Get down with preprocessors:
 **Example:** Mock data file for cleanslate/hammer
 
 ```yaml
+hammer_nav:                                     # hammer navigation controls
+  disabled: false                               # disabled         -- accepts true | false, default: false
+
+edit_mode: false                                # edit mode        -- accepts true | false, default: false
 
 shared_themes:
   "Code": "code"
