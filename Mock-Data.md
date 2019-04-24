@@ -239,10 +239,11 @@ hammer_nav:                                     # hammer navigation controls
 
 edit_mode: false                                # edit mode        -- accepts true | false, default: false
 
-shared_themes:
-  "Code": "code"
+show_editable_regions: false                    # show editable region border
+                                                #                  -- accepts true | fasle, default: false
+shared_themes:                                  # shared_themes are defined by
+  "Code": "code"                                # <r:partial name="file/path" theme="theme-name"/>
 
-show_editable_regions: false  #If true a div with `border: 1px dashed red` will be injected into the content of the region
 
 editable_region:
   main: This is content for the main editable region. Change what it says in the mock_data.yml file.
