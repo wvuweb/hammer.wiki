@@ -236,12 +236,7 @@ Get down with preprocessors:
 ```yaml
 
 shared_themes:
-  "Code":
-    "layouts/masthead--v1": "code"
-    "layouts/footer__contact--v1": "code"
-    "layouts/footer__credits--v2": "code"
-    "layouts/footer__icons--v2": "code"
-    "layouts/browser-update-org--v2": "code"
+  "Code": "code"
 
 show_editable_regions: false  #If true a div with `border: 1px dashed red` will be injected into the content of the region
 
