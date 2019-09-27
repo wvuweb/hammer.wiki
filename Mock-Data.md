@@ -505,9 +505,9 @@ blog:
 
 ```
 
-## Depreciation Notice: Changes to mock data file syntax.
+## Depreciation Notices (2): Changes to mock data file syntax.
 
-We try and make continual improvements to Hammer to make life easier for the developer to develop themes. Moving forward we will be adding depreciation notices for syntax changes in Hammer mock data in an attempt to reduce the clutter of previous implementations.  In this section, we will outline these changes and how to update your mock_data.yml
+We try and make continual improvements to Hammer to make developing themes easier. Moving forward we will be adding depreciation notices for syntax changes in Hammer mock data in an attempt to reduce the clutter of previous implementations.  In this section, we will outline these changes and how to update your mock_data.yml
 
 ### [Shared Themes Syntax](https://github.com/wvuweb/hammer/wiki/Mock-Data/_edit#shared-themes)
 
@@ -531,7 +531,8 @@ shared_themes:
   "University Relations: WVU Design System Components": "wvu-design-system-components"
 ```
 
-We are making this change so the developer no longer needs to declare each partial they are using, rather only mapping the Cleanslate theme name syntax `Code` to the local folder that the theme `code` was checked out in their `cleanslate_theme` directory.
+We are making this change so the developer no longer needs to declare each partial they are using, rather only mapping the Cleanslate theme name `Code` to the local folder path in the `cleanslate_theme` directory for that theme.  `"Code": "code"`  If you checked out the theme locally under a different directory name:   `"Code": "my_local_code"`.
+
 
 ### [Template YML override file location](https://github.com/wvuweb/hammer/wiki/Mock-Data/_edit#advanced-functionality)  
 
